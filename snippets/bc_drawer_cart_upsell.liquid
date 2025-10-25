@@ -1,0 +1,89 @@
+{% if section.settings.enable_upsell_cart %}
+    {% assign bc_products_in_list = "" %}
+    {% assign bc_upsell_products = null | sort %}
+    {% for line_item in cart.items %}
+        {% if line_item.product.metafields.bc_drawer_upsell.products != blank %}
+            {% for upsell_product in line_item.product.metafields.bc_drawer_upsell.products.value %}
+                {% unless bc_products_in_list contains upsell_product.id %}
+                    {% assign bc_products_in_list = bc_products_in_list |  append: " || " |  append: upsell_product.id %}
+                    {% assign sorted_upsell_product = upsell_product | sort %}
+                    {% assign bc_upsell_products = bc_upsell_products | concat: sorted_upsell_product %}
+                {% endunless %}
+            {% endfor %}
+        {% endif %}
+    {% endfor %}
+    <!-- bc_upsell_products {{ bc_upsell_products | json }} -->
+    {% if bc_upsell_products == blank %}
+        {% assign upsell_cart_products = section.settings.default_upsell_cart_products %}
+    {% else %}
+        {% assign upsell_cart_products = bc_upsell_products %}
+    {% endif %}
+    <div class="bc_cart_upsell_wrapper">
+        {% if bc_upsell_products != blank %}
+            <div class="bc_cart_upsell_title">
+                <h3>{{ section.settings.upsell_cart_title }}</h3>
+            </div>
+            <div class="bc_cart_upsell_products">
+                {% assign upsell_products_limit = section.settings.upsell_max_product_limit %}
+                {% assign upsell_products_counter = 0 %}
+                {% for upsell_product in upsell_cart_products %}
+                    {% unless upsell_product.available %}
+                        {% continue %}
+                    {% endunless %}
+                    {% if upsell_products_counter >= upsell_products_limit %}
+                        {% break %}
+                    {% else %}
+                        {% assign upsell_products_counter = upsell_products_counter | plus: 1 %}
+                    {% endif %}
+                    <div class="bc_cart_upsell_product" data-product-id="{{ upsell_product.id }}">
+                        <form action="/cart/add" class="bc_drawer_cart_upsell_form bc_drawer_cart_upsell_form_product_{{ upsell_product.id }}" method="post" enctype="multipart/form-data" class="product-form" data-product-form>
+                            <div class="bc_cart_upsell_product_image">
+                                <a href="{{ upsell_product.url }}">
+                                    <img src="{{ upsell_product.featured_image | img_url: '300x300' }}" alt="{{ upsell_product.featured_image.alt | escape }}">
+                                </a>
+                            </div>
+                            <div class="bc_cart_upsell_product_info">
+                                <div class="bc_cart_upsell_product_info_wrapper">
+                                    <div class="bc_cart_upsell_product_title">
+                                        <a href="{{ upsell_product.url }}">{{ upsell_product.title }}</a>
+                                    </div>
+                                    <div class="upsell_title_price_wrapper">
+                                        <div class="bc_cart_upsell_product_prices">
+                                            {% for upsell_variant in upsell_product.variants %}
+                                                <div class="bc_cart_upsell_variant_price hidden" data-varaint-id="{{ upsell_variant.id }}">
+                                                    {% if upsell_variant.compare_at_price > upsell_variant.price %}
+                                                        <span class="bc_cart_upsell_product_price_compare">{{ upsell_variant.compare_at_price | money }}</span>
+                                                    {% endif %}
+                                                    <span class="bc_cart_upsell_product_price_actual">{{ upsell_variant.price | money }}</span>
+                                                </div>
+                                            {% endfor %}
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="btn btn--secondary btn--small add_to_cart_button" data-add-to-cart{% unless upsell_product.available == false %} disabled="disabled"{% endunless %}>
+                                        <div class="upsell_buttons_unavailable">
+                                            <span class="add_to_cart_text">{{ section.settings.upsell_unavailable_button_text }}</span>
+                                        </div>
+                                        <div class="upsell_buttons_available">
+                                            <span class="add_to_cart_text">{{ section.settings.upsell_button_text }}</span>
+                                            <div class="add_to_cart_loading hidden">
+                                                <div class="lds-ring"><div></div><div></div><div></div><div></div></div>
+                                            </div>
+                                        </div>
+                                    </button>
+                                </div>
+                                <div class="add_to_cart_wrapper">
+                                    <select name="id" class="bc_cart_upsell_product_select" data-product-id="{{ upsell_product.id }}">
+                                        {% assign first_available_variant_found = false %}
+                                        {% for upsell_variant in upsell_product.variants %}
+                                            <option value="{{ upsell_variant.id }}" data-variant-availability="{% if upsell_variant.available %}true{% else %}false{% endif %}"{% if upsell_variant.available and first_available_variant_found == false %} selected{% assign first_available_variant_found = true %}{% endif %}>{{ upsell_variant.title }}</option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                {% endfor %}
+            </div>
+        {% endif %}
+    </div>
+{% endif %}

@@ -1,0 +1,52 @@
+{%- liquid
+  assign section_link = section.settings.link
+  assign section_text = section.settings.text
+  assign section_image = section.settings.image
+-%}
+
+<div class="centered_parent">
+  <div class="centered">
+    <a href="{{ section_link }}">
+      <img src="{{ section_image | img_url: 'large' }}" />
+      {% if section_text != "" %}
+        <p>{{ section_text }}</p>
+      {% endif %}
+    </a>
+  </div>
+</div>
+{% schema %}
+  {
+    "name": "Linked Image",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "image",
+        "label": "Image"
+      },
+      {
+        "type": "text",
+        "id": "link",
+        "label": "Link"
+      },
+      {
+        "type": "text",
+        "id": "text",
+        "label": "Text"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Linked Image",
+        "category": "Text"
+      }
+    ]
+  }
+{% endschema %}
+
+{% stylesheet %}
+.centered_parent{}
+.centered {display: flex;justify-content: center;}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

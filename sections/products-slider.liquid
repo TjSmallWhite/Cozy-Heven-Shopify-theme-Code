@@ -1,0 +1,71 @@
+{{ 'products-slider.css' | asset_url | stylesheet_tag }}
+{%- assign s = section.settings -%}
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+{% if s.product_list != blank %}
+  <div class="products-slider-container wrapper wrapper--full" data-section-id="{{ section.id }}" data-section-type="products-slider">
+    <div class="products-slider-wrapper">
+      <h2 class="products-slider-title">{{ s.title }}</h2>
+
+      <div class="swiper products-slider">
+        <div class="swiper-wrapper">
+          {% for item in s.product_list %}
+            {%- assign animation_delay = forloop.index0 -%}
+            <div class="swiper-slide">
+              {%- render 'product-grid-item-slide', product: item, carousel: true, animation_delay: animation_delay -%}
+            </div>
+          {% endfor %}
+        </div>
+
+        <div class="swiper-scrollbar"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const productsSlider = new Swiper('.products-slider', {
+        slidesPerView: 1.2,
+        spaceBetween: 24,
+        scrollbar: {
+          el: '.swiper-scrollbar',
+          draggable: true,
+          dragSize: 'auto',
+        },
+        breakpoints: {
+          768: {
+            slidesPerView: 4.6,
+            spaceBetween: 24,
+          }
+        },
+      });
+    });
+  </script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Products Slider",
+  "settings": [
+    {
+      "type": "product_list",
+      "id": "product_list",
+      "label": "Product list",
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Alle Produkte"
+    }
+  ],
+  "blocks": [],
+  "presets": [
+    {
+      "name": "Products Slider"
+    }
+  ]
+}
+{% endschema %}

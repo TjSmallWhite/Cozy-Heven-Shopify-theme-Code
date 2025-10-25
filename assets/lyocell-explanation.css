@@ -1,0 +1,188 @@
+.shopify-section:has(.lyocell-explanation-container) {
+  display: none;
+}
+
+.lyocell-explanation-container {
+  padding: 20px var(--gutter) 80px;
+}
+
+.lyocell-explanation-image-mobile {
+  display: none;
+}
+
+.lyocell-explanation-wrapper {
+  display: flex;
+  gap: 24px;
+}
+
+.lyocell-explanation-content {
+  display: flex;
+  flex-direction: column;
+  padding: 64px;
+  border-radius: 8px;
+  background: #FCF2EC;
+  max-width: 535px;
+}
+
+.lyocell-explanation-subtitle {
+  color: #B29886;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 140%; /* 28px */
+  margin: 0 0 24px 0;
+}
+
+.lyocell-explanation-title {
+  color: #222;
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 120%; /* 48px */
+  margin: 0 0 16px 0;
+}
+
+.lyocell-explanation-description {
+  margin: 0;
+  color: #222;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%; /* 25.6px */
+}
+
+.lyocell-explanation-benefits {
+  display: flex;
+  position: relative;
+  z-index: 2;
+  gap: 16px;
+  height: max-content;
+}
+
+.lyocell-explanation-benefit {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #FCF2EC;
+  max-width: 165px;
+  flex: 1;
+}
+
+.lyocell-explanation-benefit img {
+  margin-left: auto;
+  width: 32px;
+  height: 32px;
+}
+
+.lyocell-explanation-benefit-title {
+  margin: 0;
+  color: #222;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 120%; /* 19.2px */
+}
+
+.lyocell-explanation-benefit-description {
+  margin: 0;
+  color: rgba(34, 34, 34, 0.70);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%; /* 21px */
+}
+
+.lyocell-explanation-image {
+  display: flex;
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 16px;
+  flex-grow: 1;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.lyocell-explanation-image > img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media screen and (max-width: 1024px) {
+  .lyocell-explanation-container {
+    padding: 20px 0 48px;
+  }
+
+  .lyocell-explanation-wrapper {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .lyocell-explanation-content {
+    padding: 48px var(--gutter-mobile) 32px;
+  }
+
+  .lyocell-explanation-subtitle {
+    font-size: 16px;
+  }
+
+  .lyocell-explanation-title {
+    font-size: 32px;
+  }
+
+  .lyocell-explanation-description {
+    font-size: 14px;
+  }
+
+  .lyocell-explanation-image-desktop {
+    display: none;
+  }
+
+  .lyocell-explanation-image {
+    border-radius: 0;
+    padding: 0;
+    margin-bottom: 48px;
+    overflow: visible;
+  }
+
+  .lyocell-explanation-image > img.lyocell-explanation-image-mobile {
+    display: block;
+    position: relative;
+    top: unset;
+    left: unset;
+  }
+
+  .lyocell-explanation-benefits {
+    position: absolute;
+    bottom: 0;
+    left: var(--gutter-mobile);
+    right: var(--gutter-mobile);
+    gap: 4px;
+    transform: translateY(50%);
+  }
+
+  .lyocell-explanation-benefit {
+    padding: 12px 9px;
+    gap: 4px;
+  }
+
+  .lyocell-explanation-benefit img {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 4px;
+  }
+
+  .lyocell-explanation-benefit-title {
+    font-size: 14.2px;
+  }
+
+  .lyocell-explanation-benefit-description {
+    font-size: 10px;
+  }
+}

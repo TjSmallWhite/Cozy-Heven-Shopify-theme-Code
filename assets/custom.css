@@ -1,0 +1,23 @@
+.inventory-new {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: -8px;
+}
+
+.product__block:empty,
+.variant_metafield_message_wrapper:empty {
+    display: none !important;
+}
+
+variant-swatch-king .swatches {
+    margin: 0 !important;
+}
+
+.product__block+.variant_metafield_message_wrapper {
+    display: none !important;
+}
+
+.product-single__details {
+    gap: 16px;
+}

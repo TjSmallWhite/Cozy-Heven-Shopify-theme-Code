@@ -1,0 +1,3 @@
+[environments.dev]
+store = "cozyheaven.myshopify.com"
+port = 9293

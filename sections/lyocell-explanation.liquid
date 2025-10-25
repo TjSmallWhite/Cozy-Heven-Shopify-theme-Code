@@ -1,0 +1,96 @@
+{{ 'lyocell-explanation.css' | asset_url | stylesheet_tag }}
+{%- assign s = section.settings -%}
+
+<div class="lyocell-explanation-container">
+  <div class="lyocell-explanation-wrapper">
+    <div class="lyocell-explanation-content">
+      <p class="lyocell-explanation-subtitle">{{ s.subtitle }}</p>
+      <h2 class="lyocell-explanation-title">{{ s.title }}</h2>
+      <p class="lyocell-explanation-description">{{ s.description }}</p>
+    </div>
+
+    <div class="lyocell-explanation-image">
+      {% if s.image_des != blank %}
+        {{ s.image_des | image_url: width: 1200 | image_tag: class: 'lyocell-explanation-image-desktop' }}
+      {% endif %}
+
+      {% if s.image_mob != blank %}
+        {{ s.image_mob | image_url: width: 1200 | image_tag: class: 'lyocell-explanation-image-mobile' }}
+      {% endif %}
+
+      <div class="lyocell-explanation-benefits">
+        {% for block in section.blocks %}
+          <div class="lyocell-explanation-benefit">
+            {% if block.settings.icon != blank %}
+              {{ block.settings.icon | image_url: width: 100 | image_tag: class: 'lyocell-explanation-benefit-icon' }}
+            {% endif %}
+            <h3 class="lyocell-explanation-benefit-title">{{ block.settings.title }}</h3>
+            <p class="lyocell-explanation-benefit-description">{{ block.settings.description }}</p>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Lyocell Explanation",
+  "settings": [
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "text",
+      "id": "description",
+      "label": "Description"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_des",
+      "label": "Image Desktop"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mob",
+      "label": "Image Mobile"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "benefit",
+      "name": "Benefit",
+      "limit": 3,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "text",
+          "id": "description",
+          "label": "Description"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Lyocell Explanation"
+    }
+  ]
+}
+{% endschema %}

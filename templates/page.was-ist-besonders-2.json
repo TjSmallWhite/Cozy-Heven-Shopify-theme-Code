@@ -1,0 +1,441 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "show_page_title": false
+      }
+    },
+    "1658253473b1cabe66": {
+      "type": "section-image-with-text",
+      "settings": {
+        "section_height": "six-fifty-height",
+        "text_position": "left",
+        "wrapper": "normal",
+        "image": "shopify://shop_images/linus_32681_An_ultra_realistic_bright_photograph_captured_with__461f7953-3116-4f4e-9bb6-4ca7b1c9f51c.webp",
+        "image_background": false,
+        "bg_position": "center-center",
+        "text_alignment": "left",
+        "subheading": "Lyocell: Die Faser der Zukunft.",
+        "heading": "Was hat Lyocell mit Eukalyptus zu tun?",
+        "heading_size": 100,
+        "text": "<p>Die korrekte Bezeichnung für den umgangssprachlichen Begriff \"Eukalyptus Bettwäsche\" ist Lyocell. Die Lyocellfaser stammt aus verantwortungsvoller Holzwirtschaft & wird aus Eukalyptus, als auch aus Fichte, Birke, Kiefer und Buche gewonnen. Das luxuriöse & innovative Material eignet sich ideal für hochwertige Bettwäsche. Es ist kuschelig weich, extrem atmungsaktiv und sorgt ganzjährig für die ideale Schlaftemperatur. Gleichzeitig ist der Anbau und die Herstellung umweltfreundlicher als bei Baumwolle. Und das Beste: Die holzbasierten Fasern werden mit jedem Waschen noch weicher.</p>",
+        "button_text": "Zum Produkt",
+        "button_link": "shopify://products/bettwasche-set-night-grey",
+        "button_style": "primary",
+        "video_url": "",
+        "bg_color": ""
+      }
+    },
+    "section_overlapping_images_KYLUyg": {
+      "type": "section-overlapping-images",
+      "settings": {
+        "text_position": "left",
+        "text_alignment": "center",
+        "images_width": 750,
+        "images_offset": 60,
+        "image_1": "shopify://shop_images/Das_besondere_an_unserer_Bettwasche._3.png",
+        "image_1_position": "center-center",
+        "image_link_1": "",
+        "image_2_position": "center-center",
+        "image_link_2": "",
+        "hide_image_2": false,
+        "heading": "Wie unsere Bettwäsche den Schlaf verbessert.",
+        "description": "",
+        "button_text": "",
+        "button_link": "",
+        "button_style": "primary",
+        "video_btn_text": "Video abspielen",
+        "video_btn_url": "https://youtu.be/vc35vVkUjyw",
+        "bg_color": ""
+      }
+    },
+    "16975404351101e388": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "165822816154606f0a": {
+      "type": "section-image-accordions",
+      "blocks": {
+        "1658228161c2c8d480-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/pexels-olena-bohovyk-8067158.jpg",
+            "image_mobile": "shopify://shop_images/pexels-olena-bohovyk-8067158.jpg",
+            "bg_position": "center-center",
+            "overlay_opacity": 10,
+            "text_width": "full",
+            "text_position": "bottom-left",
+            "text_color": "text-light",
+            "title": "Hier entsteht deine Bettwäsche",
+            "text": "Das Holz für Lyocell (TENCEL™) stammt aus nachhaltiger Forstwirtschaft. Auf künstliche Bewässerung wird verzichtet. Das spart im Vergleich zur Baumwolle enorme Menge an Wasser. Das benötigte Holz wächst außerdem schnell wieder nach.",
+            "btn_text": "",
+            "btn_link": "",
+            "btn_style": "primary",
+            "btn_text_2": "",
+            "btn_link_2": "",
+            "btn_style_2": "secondary"
+          }
+        },
+        "1658228161c2c8d480-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/5ec55569-6e4e3d30_744ll.jpg",
+            "bg_position": "center-center",
+            "overlay_opacity": 30,
+            "text_width": "full",
+            "text_position": "bottom-left",
+            "text_color": "text-light",
+            "title": "Die Holzschnipsel werden eingeweicht.",
+            "text": "Zunächst wird das Holz zerkleinert. Die Holzschnipsel werden nun mit einem innovativen Lösungsmittel eingeweicht, das später sogar fast vollständig wiederverwendet wird. Die EU zeichnete dieses schonende Verfahren mit dem Europäischen Umweltpreis aus.",
+            "btn_text": "",
+            "btn_link": "",
+            "btn_style": "primary",
+            "btn_text_2": "",
+            "btn_link_2": "",
+            "btn_style_2": "secondary"
+          }
+        },
+        "1658228161c2c8d480-3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/tencel-lyocell-fibers.jpg",
+            "bg_position": "center-center",
+            "overlay_opacity": 35,
+            "text_width": "full",
+            "text_position": "bottom-left",
+            "text_color": "text-light",
+            "title": "Von der Holzmasse zur Faser.",
+            "text": "Durch den innovativen & umweltschonenden Prozess wird die weiche Lyocellfaser aus der Holzmasse gelöst. Diese wird anschließend zu Garn verarbeitet. Im nächsten Schritt wird daraus unsere kuschelige Bettwäsche mit luxuriöser 300 TC Fadendichte gewebt.",
+            "btn_text": "",
+            "btn_link": "",
+            "btn_style": "primary",
+            "btn_text_2": "",
+            "btn_link_2": "",
+            "btn_style_2": "secondary"
+          }
+        },
+        "1658228161c2c8d480-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/custom_resized_bda26ad9-a3e6-42fd-89ac-7e20c47855b4_Cropped.jpg",
+            "image_mobile": "shopify://shop_images/custom_resized_bda26ad9-a3e6-42fd-89ac-7e20c47855b4.jpg",
+            "bg_position": "center-center",
+            "overlay_opacity": 15,
+            "text_width": "full",
+            "text_position": "bottom-left",
+            "text_color": "text-light",
+            "title": "Fertig ist die Bettwäsche.",
+            "text": "Sobald deine Bestellung eingegangen ist wird sie von uns sorgfältig verpackt und via Recycle Paket zu dir versendet. Wir wünschen dir viel Spaß und erholsame Nächte mit deiner neuen COZY HEAVEN Bettwäsche.",
+            "btn_text": "",
+            "btn_link": "",
+            "btn_style": "primary",
+            "btn_text_2": "",
+            "btn_link_2": "",
+            "btn_style_2": "secondary"
+          }
+        }
+      },
+      "block_order": [
+        "1658228161c2c8d480-1",
+        "1658228161c2c8d480-2",
+        "1658228161c2c8d480-3",
+        "1658228161c2c8d480-0"
+      ],
+      "settings": {
+        "wrapper": "normal",
+        "add_spacing": true,
+        "accordion_height": "six-fifty-height",
+        "heading_size": 100
+      }
+    },
+    "16642726588c77bd0a": {
+      "type": "section-columns",
+      "blocks": {
+        "166427265788d6ec9c-0": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/custom_resized_85f8c626-4a98-463c-8a65-790a98928ef8.jpg",
+            "bg_position": "center-center",
+            "title": "𝗥𝗲𝗱𝘂𝘇𝗶𝗲𝗿𝘁𝗲𝗿 𝗪𝗮𝘀𝘀𝗲𝗿𝘃𝗲𝗿𝗯𝗿𝗮𝘂𝗰𝗵",
+            "text": "<p>Das verwendete Holz benötigt zum Wachsen keine künstliche Bewässerung. Zudem wird bei der Herstellung der Faser ein besonderes Lösungsmittel eingesetzt, das später fast vollständig wiederverwendet wird. Im Vergleich zu Baumwolle spart das enorme Mengen an Wasser pro Set!</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "text",
+            "show_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "166427265788d6ec9c-1": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/pexels-olena-bohovyk-8067158.jpg",
+            "bg_position": "center-center",
+            "title": "𝗡𝗮𝗰𝗵𝗵𝗮𝗹𝘁𝗶𝗴𝗲 𝗙𝗼𝗿𝘀𝘁𝘄𝗶𝗿𝘁𝘀𝗰𝗵𝗮𝗳𝘁",
+            "text": "<p>Das verwendete Holz für TENCEL™ Lyocell stammt aus nachhaltigem Waldanbau, dessen Fläche nicht zum Nahrungsmittelanbau geeignet ist. Es steht also nicht Konkurrenz dazu. Außerdem wird beim Anbau auf Pestizide verzichtet.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "text",
+            "show_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "166427265788d6ec9c-2": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/pexels-muffin-creatives-2203683.jpg",
+            "bg_position": "center-center",
+            "title": "𝗕𝗶𝗼𝗹𝗼𝗴𝗶𝘀𝗰𝗵 𝗮𝗯𝗯𝗮𝘂𝗯𝗮𝗿 𝘂𝗻𝗱 𝗸𝗼𝗺𝗽𝗼𝘀𝘁𝗶𝗲𝗿𝗯𝗮𝗿",
+            "text": "<p>TENCEL™ Lyocell ist nachhaltig produziert & zudem biologisch abbaubar. Die Fasern sind außerdem kompostierbar. Somit können die Bestandteile der Natur zurückgeführt werden.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "text",
+            "show_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        }
+      },
+      "block_order": [
+        "166427265788d6ec9c-0",
+        "166427265788d6ec9c-1",
+        "166427265788d6ec9c-2"
+      ],
+      "settings": {
+        "title": "Besser für die Umwelt. Besser für dich.",
+        "wrapper": "normal",
+        "columns": 3,
+        "videowise": "",
+        "bg_color": "#e8d6ca",
+        "align_text": "text-left",
+        "equalize_height": true,
+        "image_aspect_ratio": 0.8,
+        "show_images": true
+      }
+    },
+    "1660303591aaad884b": {
+      "type": "section-text",
+      "blocks": {
+        "1660303591bd4d59c7-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "<p>Kuschelig. Luxuriös. Nachhaltig.</p>",
+            "size": 125
+          }
+        },
+        "1660303591bd4d59c7-1": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>Die einzigartigen Vorteile von Lyocell Bettwäsche.</p>",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "1660303591bd4d59c7-0",
+        "1660303591bd4d59c7-1"
+      ],
+      "settings": {
+        "text_position": "center",
+        "wrapper": "narrow",
+        "padding": "standard-padding",
+        "bg_color": "",
+        "text_color": "text-dark"
+      }
+    },
+    "1658168002dd2b8919": {
+      "type": "section-icons-row",
+      "blocks": {
+        "1658168002e071bac7-0": {
+          "type": "text",
+          "settings": {
+            "icon_name": "star",
+            "icon_image": "shopify://shop_images/icons8-gefullte-feder-50.png",
+            "title": "Kuschelig weich",
+            "text": "<p>Lyocell Fasern sind extrem weich & geschmeidig. Sie liegen sanft auf der Haut und werden mit jedem Waschen noch weicher.</p>"
+          }
+        },
+        "c21b7348-5f0f-4f0f-babd-e97b72c5e4e4": {
+          "type": "text",
+          "settings": {
+            "icon_name": "clock",
+            "icon_image": "shopify://shop_images/icons8-thermometer-64.png",
+            "title": "Ganzjährig geeignet",
+            "text": "<p>Besser schlafen dank idealer Wärmegulierung. Nicht zu kalt, nicht zu warm. Ganzjährig die ideale Schlaftemperatur.</p>"
+          }
+        },
+        "1658168002e071bac7-1": {
+          "type": "text",
+          "settings": {
+            "icon_name": "heart",
+            "icon_image": "shopify://shop_images/icons8-soft-50.png",
+            "title": "Sanft zu Haut & Haar",
+            "text": "<p>Bye Bye Frizz! Unsere Bettwäsche ist ideal geeignet für empfindliche Haare & Haut. Die weichen Fasern können Haarbruch & Hautirritationen vorbeugen.</p>"
+          }
+        },
+        "064ee51f-3f92-4d90-8261-9dfc24febf42": {
+          "type": "text",
+          "settings": {
+            "icon_name": "star",
+            "icon_image": "shopify://shop_images/icons8-sparkling-50_1.png",
+            "title": "Luxuriöser Glanz",
+            "text": "<p>Die glatte Oberfläche der Fasern verleiht der Bettwäsche einen edlen & seidigen Glanz ohne \"glitschig\" zu sein.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "1658168002e071bac7-0",
+        "c21b7348-5f0f-4f0f-babd-e97b72c5e4e4",
+        "1658168002e071bac7-1",
+        "064ee51f-3f92-4d90-8261-9dfc24febf42"
+      ],
+      "settings": {
+        "alignment": "center",
+        "columns": 4,
+        "icons_width": 50,
+        "bg_color": "#ffffff",
+        "box_color": "#e8d6ca",
+        "text_color": "#333333"
+      }
+    },
+    "1658389350bbbfeb5b": {
+      "type": "section-icons-row",
+      "blocks": {
+        "f402bdac-4ddc-47af-b1a9-8d6b8776ddac": {
+          "type": "text",
+          "settings": {
+            "icon_name": "clock",
+            "icon_image": "shopify://shop_images/icons8-baby-50.png",
+            "title": "Atmungsaktiv",
+            "text": "<p>TENCEL™ Lyocell nimmt Feuchtigkeit effizient auf & transportiert sie blitzschnell an die Luft. So bleibst du angenehm kühl & trocken. Schweiß & Nässe werden somit reduziert.</p>"
+          }
+        },
+        "1658389350c5443803-0": {
+          "type": "text",
+          "settings": {
+            "icon_name": "star",
+            "icon_image": "shopify://shop_images/icons8-schild-50.png",
+            "title": "Reduziert Nährboden für Bakterien und Milben",
+            "text": "<p>Die innovative Lyocellfaser kann die Ursache von Bakterien, Milben & Gerüche reduzieren. So bleibt dein Bett länger frisch. Auch für Allergiker vorteilhaft.</p>"
+          }
+        },
+        "1658389350c5443803-1": {
+          "type": "text",
+          "settings": {
+            "icon_name": "zap",
+            "icon_image": "shopify://shop_images/Design_ohne_Titel_22_386f8277-c4e6-424d-9e2d-9c3f22b6c14c.png",
+            "title": "Anti-Frizz & Anti-Statisch",
+            "text": "<p>Schluss mit abstehenden Haaren & nervigen Stromschlägen, wie bei synthetischen Stoffen. Lyocell ist von Natur aus antistatisch.</p>"
+          }
+        },
+        "1658389350c5443803-2": {
+          "type": "text",
+          "settings": {
+            "icon_name": "award",
+            "icon_image": "shopify://shop_images/icons8-recycling-64.png",
+            "title": "Kompostierbar",
+            "text": "<p>TENCEL™ Lyocell ist nachhaltig produziert & biologisch abbaubar. Es kann so der Natur zurückgeführt werden.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "f402bdac-4ddc-47af-b1a9-8d6b8776ddac",
+        "1658389350c5443803-0",
+        "1658389350c5443803-1",
+        "1658389350c5443803-2"
+      ],
+      "settings": {
+        "alignment": "center",
+        "columns": 4,
+        "icons_width": 50,
+        "bg_color": "#ffffff",
+        "box_color": "#e8d6ca",
+        "text_color": "#333333"
+      }
+    },
+    "1659694722416aa62d": {
+      "type": "section-text",
+      "blocks": {
+        "1659694722aa65c73e-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "<p>Unsere Zertifikate</p>",
+            "size": 125
+          }
+        },
+        "1659694722aa65c73e-1": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>Schlafen mit gutem Gewissen.</p>",
+            "size": 100
+          }
+        },
+        "6fb04e43-4d79-4db7-9c69-f66999335225": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Design_ohne_Titel_12.png",
+            "image_width": 500,
+            "image_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "1659694722aa65c73e-0",
+        "1659694722aa65c73e-1",
+        "6fb04e43-4d79-4db7-9c69-f66999335225"
+      ],
+      "disabled": true,
+      "settings": {
+        "text_position": "center",
+        "wrapper": "narrow",
+        "padding": "standard-padding",
+        "bg_color": "#ffffff",
+        "text_color": "text-dark"
+      }
+    },
+    "ea3ff0e8-e94f-4be4-8b5a-7c17e66b7053": {
+      "type": "section-image-with-text",
+      "settings": {
+        "section_height": "seven-fifty-height",
+        "text_position": "right",
+        "wrapper": "normal",
+        "image": "shopify://shop_images/SoftMintV5.jpg",
+        "image_background": false,
+        "bg_position": "center-center",
+        "text_alignment": "left",
+        "subheading": "Aus Holz wird luxuriöse Lyocellfaser",
+        "heading": "Schon mal in Bettwäsche aus Lyocell geschlafen?",
+        "heading_size": 100,
+        "text": "<p>Mal ehrlich: So eine Bettwäsche hattest du noch nie. Ultra kuschelig, edel glänzend und zu 100% aus Lyocell (TENCEL™). Wer einmal darin geschlafen hat, will nichts anderes mehr. Du wirst begeistert sein.</p>",
+        "button_text": "JETZT BESTELLEN",
+        "button_link": "shopify://products/bettwasche-set-night-grey",
+        "button_style": "primary",
+        "video_url": "",
+        "bg_color": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "1658253473b1cabe66",
+    "section_overlapping_images_KYLUyg",
+    "16975404351101e388",
+    "165822816154606f0a",
+    "16642726588c77bd0a",
+    "1660303591aaad884b",
+    "1658168002dd2b8919",
+    "1658389350bbbfeb5b",
+    "1659694722416aa62d",
+    "ea3ff0e8-e94f-4be4-8b5a-7c17e66b7053"
+  ]
+}

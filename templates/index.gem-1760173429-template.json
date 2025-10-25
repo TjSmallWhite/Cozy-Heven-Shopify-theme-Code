@@ -1,0 +1,1032 @@
+{
+  "sections": {
+    "slideshow-0": {
+      "type": "section-slideshow",
+      "blocks": {
+        "image_JEFMe6": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Rectangle_1.png",
+            "image_mobile": "shopify:\/\/shop_images\/Rectangle_1.png",
+            "bg_position": "center-center",
+            "overlay_opacity": 10,
+            "text_width": "normal",
+            "text_position": "bottom-left",
+            "text_color": "text-light",
+            "title": "Bis zu 60€ Rabatt!",
+            "text": "Cozy-Fest Season. Nur für kurze Zeit!",
+            "slide_btn_text": "JETZT SPAREN",
+            "slide_btn_link": "shopify:\/\/collections\/alle-produkte",
+            "slide_btn_style": "primary",
+            "slide_btn_text_2": "",
+            "slide_btn_link_2": "",
+            "slide_btn_style_2": "primary btn--small",
+            "video_btn_text": "",
+            "video_btn_link": ""
+          }
+        },
+        "e8a43cbf-2b1e-4851-8a0e-42eee21c4dfc": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Rectangle_2.png",
+            "image_mobile": "shopify:\/\/shop_images\/Rectangle_2.png",
+            "bg_position": "center-center",
+            "overlay_opacity": 10,
+            "text_width": "normal",
+            "text_position": "bottom-left",
+            "text_color": "text-light",
+            "title": "Mach dein Cozy komplett",
+            "text": "Cozy-Fest Season. Jetzt entdecken und genießen!",
+            "slide_btn_text": "BUNDLES ENTDECKEN",
+            "slide_btn_link": "shopify:\/\/products\/cozy-couple-bundle-coffee-brown",
+            "slide_btn_style": "primary",
+            "slide_btn_text_2": "",
+            "slide_btn_link_2": "",
+            "slide_btn_style_2": "primary btn--small",
+            "video_btn_text": "",
+            "video_btn_link": ""
+          }
+        },
+        "c98c3647-ed69-46f9-9f8b-3871b618bcff": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Rectangle_4.png",
+            "image_mobile": "shopify:\/\/shop_images\/Rectangle_4.png",
+            "bg_position": "center-center",
+            "overlay_opacity": 0,
+            "text_width": "normal",
+            "text_position": "bottom-left",
+            "text_color": "text-light",
+            "title": "-10% EXTRA auf alle Bundles",
+            "text": "Cozy-Fest Season. Sei dabei, bevor’s vorbei ist!",
+            "slide_btn_text": "JETZT ZUM SALE",
+            "slide_btn_link": "shopify:\/\/products\/eukalyptus-bettlaken-shiny-white",
+            "slide_btn_style": "primary",
+            "slide_btn_text_2": "",
+            "slide_btn_link_2": "",
+            "slide_btn_style_2": "secondary btn--small",
+            "video_btn_text": "",
+            "video_btn_link": ""
+          }
+        },
+        "87512c0d-eab9-46f8-bf1c-f5425e8c6892": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Rectangle_3.png",
+            "image_mobile": "shopify:\/\/shop_images\/Rectangle_3.png",
+            "bg_position": "center-top",
+            "overlay_opacity": 10,
+            "text_width": "normal",
+            "text_position": "bottom-left",
+            "text_color": "text-light",
+            "title": "Exklusiv 20% + 10% EXTRA",
+            "text": "Cozy-Fest Season. Verpasse das nicht!",
+            "slide_btn_text": "EXKLUSIVE ANGEBOTE ENTDECKEN",
+            "slide_btn_link": "shopify:\/\/collections\/alle-produkte",
+            "slide_btn_style": "primary",
+            "slide_btn_text_2": "",
+            "slide_btn_link_2": "",
+            "slide_btn_style_2": "secondary",
+            "video_btn_text": "",
+            "video_btn_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_JEFMe6",
+        "e8a43cbf-2b1e-4851-8a0e-42eee21c4dfc",
+        "c98c3647-ed69-46f9-9f8b-3871b618bcff",
+        "87512c0d-eab9-46f8-bf1c-f5425e8c6892"
+      ],
+      "settings": {
+        "slide_height": "full-height",
+        "show_nav_dots": true,
+        "show_nav_arrows": false,
+        "show_arrow_down": false,
+        "autoplay": true,
+        "duration": 4,
+        "transition": "slide",
+        "enable_zoom_animation": true,
+        "heading_size": 120
+      }
+    },
+    "hero_banner_KYm4Tk": {
+      "type": "hero-banner",
+      "blocks": {
+        "secondary_banner_MXbVWr": {
+          "type": "secondary_banner",
+          "settings": {
+            "secondary_image_des": "shopify:\/\/shop_images\/hero-banner-sec-1-des.png",
+            "secondary_image_mobile": "shopify:\/\/shop_images\/hero-banner-sec-1-mob.png",
+            "secondary_title": "Weniger schwitzen!",
+            "secondary_button_link": "shopify:\/\/products\/luxus-lyocell-bettwasche-soft-mint",
+            "secondary_badge_text": "20% RABATT",
+            "secondary_badge_color": "#ac3434"
+          }
+        },
+        "secondary_banner_eXNNqz": {
+          "type": "secondary_banner",
+          "settings": {
+            "secondary_image_des": "shopify:\/\/shop_images\/hero-banner-sec-2-des.png",
+            "secondary_image_mobile": "shopify:\/\/shop_images\/hero-banner-sec-2-mob.png",
+            "secondary_title": "Komfort spüren!",
+            "secondary_button_link": "shopify:\/\/products\/eukalyptus-bettwasche-royal-green",
+            "secondary_badge_text": "Lyocell",
+            "secondary_badge_color": "#4db85f"
+          }
+        }
+      },
+      "block_order": [
+        "secondary_banner_MXbVWr",
+        "secondary_banner_eXNNqz"
+      ],
+      "name": "Hero Banner",
+      "settings": {
+        "hero_image_des": "shopify:\/\/shop_images\/Desktop_Hero_Image_3.jpg",
+        "hero_image_mobile": "shopify:\/\/shop_images\/BR_Hero_Mobil_Test.png",
+        "title": "END OF SUMMER SALE. Bis -30%💥",
+        "description": "Riesige Rabatte zum Ende des Sommers! Jetzt bestellen und traumhaft sparen.",
+        "button_text": "Alle Produkte",
+        "button_link": "shopify:\/\/collections\/alle-produkte"
+      }
+    },
+    "a58f6d2c-d854-49c6-81eb-44c2a4eac2e1": {
+      "type": "section-logo-list",
+      "blocks": {
+        "template--18888626766166__a58f6d2c-d854-49c6-81eb-44c2a4eac2e1-item_logo-1": {
+          "type": "item_logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/19040281-forbes-schwarzes-logo-auf-weissem-hintergrund-kostenlos-vektor.jpg",
+            "logos_width": 170,
+            "url": ""
+          }
+        },
+        "item_logo_3344rL": {
+          "type": "item_logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Logo_Welt_der_Wunder_neu_svg.png",
+            "logos_width": 150,
+            "url": ""
+          }
+        },
+        "item_logo_q4LEQR": {
+          "type": "item_logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Design_ohne_Titel_76.png",
+            "logos_width": 180,
+            "url": ""
+          }
+        },
+        "item_logo_mrngQz": {
+          "type": "item_logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Grazia-Logo.svg",
+            "logos_width": 140,
+            "url": ""
+          }
+        },
+        "template--18888626766166__a58f6d2c-d854-49c6-81eb-44c2a4eac2e1-item_logo-5": {
+          "type": "item_logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/FurSieLogo.png",
+            "logos_width": 130,
+            "url": ""
+          }
+        },
+        "item_logo_fDTeiW": {
+          "type": "item_logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Design_ohne_Titel_62.png",
+            "logos_width": 140,
+            "url": ""
+          }
+        },
+        "item_logo_8d9Ayc": {
+          "type": "item_logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/AJOURE__Logo_svg.png",
+            "logos_width": 150,
+            "url": ""
+          }
+        },
+        "template--18888626766166__a58f6d2c-d854-49c6-81eb-44c2a4eac2e1-item_logo-2": {
+          "type": "item_logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/9_70bb5ed2-a21d-4c71-81e0-8c1c72d15b64.png",
+            "logos_width": 140,
+            "url": ""
+          }
+        },
+        "template--18888626766166__a58f6d2c-d854-49c6-81eb-44c2a4eac2e1-item_logo-4": {
+          "type": "item_logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/2560px-Die_Rheinpfalz_logo_svg.png",
+            "logos_width": 180,
+            "url": ""
+          }
+        },
+        "template--18888626766166__a58f6d2c-d854-49c6-81eb-44c2a4eac2e1-item_logo-3": {
+          "type": "item_logo",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Design_ohne_Titel_48.png",
+            "logos_width": 120,
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--18888626766166__a58f6d2c-d854-49c6-81eb-44c2a4eac2e1-item_logo-1",
+        "item_logo_3344rL",
+        "item_logo_q4LEQR",
+        "item_logo_mrngQz",
+        "template--18888626766166__a58f6d2c-d854-49c6-81eb-44c2a4eac2e1-item_logo-5",
+        "item_logo_fDTeiW",
+        "item_logo_8d9Ayc",
+        "template--18888626766166__a58f6d2c-d854-49c6-81eb-44c2a4eac2e1-item_logo-2",
+        "template--18888626766166__a58f6d2c-d854-49c6-81eb-44c2a4eac2e1-item_logo-4",
+        "template--18888626766166__a58f6d2c-d854-49c6-81eb-44c2a4eac2e1-item_logo-3"
+      ],
+      "settings": {
+        "header": "𝗕𝗘𝗞𝗔𝗡𝗡𝗧 𝗔𝗨𝗦 𝗣𝗥𝗘𝗦𝗦𝗘 𝗨𝗡𝗗 𝗧𝗩",
+        "bg_color": "#e8d6ca"
+      }
+    },
+    "1654162120fd1f660a": {
+      "type": "section-icons-row",
+      "blocks": {
+        "1654162120afbe72db-2": {
+          "type": "text",
+          "settings": {
+            "icon_name": "heart",
+            "title": "Ultra-Weich-Formel",
+            "text": "<p>Das musst du gefühlt haben! Unsere Lyocellfasern sind unvergleichlich weich & geschmeidig. Sie liegen sanft auf der Haut & werden mit jedem Waschgang noch weicher.<\/p>"
+          }
+        },
+        "b0ff83c6-4d61-43e1-87de-50e99054a357": {
+          "type": "text",
+          "settings": {
+            "icon_name": "star",
+            "icon_image": "shopify:\/\/shop_images\/67.png",
+            "title": "Reduziert Schweiß & Nässe",
+            "text": "<p>Endlich weniger schwitzen. Unser Bettwäsche sorgt ganzjährig für die perfekte Schlaftemperatur. Sie ist ultra atmungsaktiv wurde speziell dafür entwickelt um Schweiß & Nässe zu reduzieren.<\/p>"
+          }
+        },
+        "1654162120afbe72db-1": {
+          "type": "text",
+          "settings": {
+            "icon_name": "award",
+            "title": "Hergestellt in Portugal",
+            "text": "<p>Hier steckt noch echtes Handwerk drin. Wir produzieren in einem erfahrenen Familienbetrieb in Portugal und setzen lieber auf Qualität statt auf Massenproduktion am Fließband.<\/p>"
+          }
+        },
+        "1654162120afbe72db-0": {
+          "type": "text",
+          "settings": {
+            "icon_name": "truck",
+            "icon_image": "shopify:\/\/shop_images\/pngwing.com.png",
+            "title": "Nachhaltiger als Baumwolle",
+            "text": "<p>Lyocell wird aus Eukalyptus & anderen Hölzern gewonnen und spart enorme Mengen Wasser pro Set im Vergleich zu Baumwolle. Das schonende Herstellungsverfahren von TENCEL Lyocell erhielt sogar den EU Umweltpreis.<\/p>"
+          }
+        },
+        "text_8EVEMA": {
+          "type": "text",
+          "settings": {
+            "icon_name": "clock",
+            "title": "Feature",
+            "text": ""
+          }
+        },
+        "text_qJtHRR": {
+          "type": "text",
+          "settings": {
+            "icon_name": "clock",
+            "title": "Feature",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "1654162120afbe72db-2",
+        "b0ff83c6-4d61-43e1-87de-50e99054a357",
+        "1654162120afbe72db-1",
+        "1654162120afbe72db-0",
+        "text_8EVEMA",
+        "text_qJtHRR"
+      ],
+      "disabled": true,
+      "settings": {
+        "alignment": "center",
+        "columns": 4,
+        "icons_width": 60,
+        "bg_color": "#f4eee8",
+        "box_color": "#e8d6ca",
+        "text_color": "#333333"
+      }
+    },
+    "products_slider_F4zyXJ": {
+      "type": "products-slider",
+      "name": "Products Slider",
+      "settings": {
+        "product_list": [
+          "cozy-couple-bundle-coffee-brown",
+          "bettwasche-set-coffee-brown",
+          "luxus-lyocell-kissenbezug-coffee-brown",
+          "luxus-lyocell-spannbettlaken-coffee-brown",
+          "cozy-couple-bundle-stone-grey",
+          "luxus-lyocell-bettwasche-stone-grey",
+          "luxus-lyocell-kissenbezug-stone-grey",
+          "luxus-lyocell-spannbettlaken-stone-grey",
+          "cozy-couple-bundle-soft-mint",
+          "luxus-lyocell-bettwasche-soft-mint",
+          "luxus-lyocell-kissenbezug-soft-mint",
+          "luxus-lyocell-spannbettlaken-soft-mint",
+          "cozy-couple-bundle-ice-blue",
+          "bettwasche-ice-blue",
+          "luxus-lyocell-kissenbezug-ice-blue",
+          "luxus-lyocell-spannbettlaken-ice-blue",
+          "cozy-couple-bundle-light-rose",
+          "luxus-lyocell-bettwasche-light-rose",
+          "luxus-lyocell-kissenbezug-light-rose",
+          "luxus-lyocell-spannbettlaken-light-rose",
+          "cozy-couple-bundle-berry-red",
+          "eukalyptus-bettwasche-berry-red",
+          "eukalyptus-kissenbezug-berry-red",
+          "eukalyptus-spannbettlaken-berry-red",
+          "cozy-couple-bundle-deep-blue",
+          "eukalyptus-bettwasche-deep-blue",
+          "eukalyptus-kissenbezug-deep-blue",
+          "eukalyptus-spannbettlaken-deep-blue",
+          "cozy-couple-bundle-royal-green",
+          "eukalyptus-bettwasche-royal-green",
+          "eukalyptus-kissenbezug-royal-green",
+          "eukalyptus-spannbettlaken-royal-green",
+          "cozy-couple-bundle-night-grey",
+          "bettwasche-set-night-grey",
+          "eukalyptus-kissen-night-grey",
+          "eukalyptus-spannbettlaken-night-grey"
+        ],
+        "title": "Alle Produkte"
+      }
+    },
+    "section_overlapping_images_VfVjTm": {
+      "type": "section-overlapping-images",
+      "settings": {
+        "text_position": "left",
+        "text_alignment": "center",
+        "images_width": 750,
+        "images_offset": 60,
+        "image_1": "shopify:\/\/shop_images\/Clean_New_models_and_rooms_mid_july_16.07.25.jpg",
+        "image_1_position": "center-center",
+        "image_link_1": "shopify:\/\/products\/luxus-lyocell-bettwasche-soft-mint",
+        "image_2_position": "center-center",
+        "image_link_2": "shopify:\/\/products\/luxus-lyocell-bettwasche-soft-mint",
+        "hide_image_2": false,
+        "heading": "Der perfekte Stoff für erholsam Nächte!",
+        "description": "<p>Unsere atmungsaktive Bettwäsche hält dich angenehm temperiert & trocken - ideal für erholsame Nächte. Lyocellfaser ist einzigartig weich sorgt für ein luxuriöses Schlafgefühl. Gewonnen wird TENCEL™ Lyocel<strong>l<\/strong> aus Eukalyptus u.a. Hölzern. Anschließend wird sie in einem Familienbetrieb in Portugal produziert. Für himmlischen Schlaf und mehr Erholung. Du wirst begeistert sein!<\/p>",
+        "button_text": "JETZT BIS 25% SPAREN",
+        "button_link": "shopify:\/\/products\/luxus-lyocell-bettwasche-soft-mint",
+        "button_style": "secondary btn--small",
+        "video_btn_text": "",
+        "video_btn_url": "",
+        "bg_color": "#f4eee8"
+      }
+    },
+    "section_overlapping_images_i7HWcX": {
+      "type": "section-overlapping-images",
+      "settings": {
+        "text_position": "right",
+        "text_alignment": "center",
+        "images_width": 700,
+        "images_offset": 60,
+        "image_1": "shopify:\/\/shop_images\/CozyHeavenWeltDerWunder_6469c53e-4541-4b47-baa4-27c48016c4d8.jpg",
+        "image_1_position": "center-bottom",
+        "image_link_1": "",
+        "image_2_position": "center-center",
+        "image_link_2": "",
+        "hide_image_2": false,
+        "heading": "Welt der Wunder! COZY HEAVEN im Test.",
+        "description": "",
+        "button_text": "",
+        "button_link": "",
+        "button_style": "primary",
+        "video_btn_text": "Video Abspielen",
+        "video_btn_url": "https:\/\/www.youtube.com\/watch?v=v5sH0VVkP7U",
+        "bg_color": "#e8d6ca"
+      }
+    },
+    "products-list": {
+      "type": "section-products-list",
+      "blocks": {
+        "cf81c556-a326-4e2e-bf8c-d5f09edfe7ec": {
+          "type": "product",
+          "settings": {
+            "product": "cozy-couple-bundle-shiny-white",
+            "title": "Top-Deal! 30% auf Shiny White",
+            "product_description": "Mit unserem beliebten \"Shiny White\" Design bringst du Eleganz in dein Schlafzimmer. Sie ist traumhaft weich und lässt sich perfekt mit jedem Einrichtungsstil & Farben kombinieren.",
+            "button_text": "TOP DEAL - JETZT 30% SPAREN",
+            "show_second_image": false,
+            "image_1": "shopify:\/\/shop_images\/1_deb5effd-88a8-41b5-a5cf-65f46116b3fd.png",
+            "image_2": "shopify:\/\/shop_images\/3_a891def1-a5c2-4d92-82a8-99d18ff0e178.png"
+          }
+        }
+      },
+      "block_order": [
+        "cf81c556-a326-4e2e-bf8c-d5f09edfe7ec"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "🔥 Besteller Doppelset traumhaft reduziert! 🔥",
+        "wrapper": "normal",
+        "heading_size": 120,
+        "button_style": "secondary",
+        "image_aspect_ratio": 1,
+        "bg_color": "#f4eee8"
+      }
+    },
+    "section_overlapping_images_YLhqid": {
+      "type": "section-overlapping-images",
+      "settings": {
+        "text_position": "right",
+        "text_alignment": "center",
+        "images_width": 750,
+        "images_offset": 60,
+        "image_1": "shopify:\/\/shop_images\/Decken_Kissen_Bilder_11.png",
+        "image_1_position": "center-center",
+        "image_link_1": "shopify:\/\/products\/cozy-luxus-bettdecke",
+        "image_2": "shopify:\/\/shop_images\/Decke_Kissen_Features_18.11.24_3.png",
+        "image_2_position": "center-center",
+        "image_link_2": "shopify:\/\/products\/cozy-luxus-kopfkissen",
+        "hide_image_2": false,
+        "heading": "NEU! Unsere Lyocell Decken & Kopfkissen",
+        "description": "<p>Die perfekte Ergänzung zur Bettwäsche für noch besseren Schlaf! Gleiches Material, gleiche Vorteile. Lass dich begeistern von unseren hochwertigen Lyocell Decken & Kissen. Hergestellt in Portugal.<\/p>",
+        "button_text": "JETZT BESTELLEN",
+        "button_link": "shopify:\/\/products\/cozy-luxus-bettdecke",
+        "button_style": "primary",
+        "video_btn_text": "",
+        "video_btn_url": "",
+        "bg_color": "#f4eee8"
+      }
+    },
+    "169789958649fcc456": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "grid-2": {
+      "type": "section-grid",
+      "blocks": {
+        "908133c2-74f4-419e-8b70-0bf79a2f73f9": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/BR_Hero_Mobil_Test.png",
+            "bg_position": "center-center",
+            "overlay_opacity": 10,
+            "text_position": "bottom-left",
+            "subheading": "",
+            "title": "Berry Red",
+            "text": "",
+            "button_text": "",
+            "link": "shopify:\/\/products\/eukalyptus-bettwasche-berry-red",
+            "secondary_button_text": "",
+            "secondary_button_link": "",
+            "text_color": "text-light"
+          }
+        },
+        "96f8fe19-8396-4438-907a-163c0a2e4d48": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/2_54892c19-8dde-4e3d-a48f-5c5487e740df.jpg",
+            "bg_position": "center-center",
+            "overlay_opacity": 10,
+            "text_position": "bottom-left",
+            "subheading": "",
+            "title": "Deep Blue",
+            "text": "",
+            "button_text": "",
+            "link": "shopify:\/\/products\/eukalyptus-bettwasche-deep-blue",
+            "secondary_button_text": "",
+            "secondary_button_link": "",
+            "text_color": "text-light"
+          }
+        },
+        "image_j6dYH3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/NightGreyV2Real.jpg",
+            "bg_position": "center-center",
+            "overlay_opacity": 10,
+            "text_position": "bottom-left",
+            "subheading": "",
+            "title": "Night Grey",
+            "text": "",
+            "button_text": "",
+            "link": "shopify:\/\/products\/bettwasche-set-night-grey",
+            "secondary_button_text": "",
+            "secondary_button_link": "",
+            "text_color": "text-light"
+          }
+        }
+      },
+      "block_order": [
+        "908133c2-74f4-419e-8b70-0bf79a2f73f9",
+        "96f8fe19-8396-4438-907a-163c0a2e4d48",
+        "image_j6dYH3"
+      ],
+      "settings": {
+        "height": "450",
+        "wrapper": "normal",
+        "add_spacing": true,
+        "heading_size": 150,
+        "button_style": "secondary btn--small",
+        "secondary_button_style": "secondary btn--small",
+        "bg_color": "#e8d6ca",
+        "enable_slider_mobile": true
+      }
+    },
+    "16600336234a0559f0": {
+      "type": "section-image-accordions",
+      "blocks": {
+        "1660033623a7b35383-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/4_16b44423-0822-477c-aa7d-59876c63b616.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/Betterimage.ai_1727162609978.jpg",
+            "bg_position": "center-center",
+            "overlay_opacity": 0,
+            "text_width": "full",
+            "text_position": "bottom-left",
+            "text_color": "text-light",
+            "title": "Deep Blue",
+            "text": "Ruhig & Gelassen",
+            "btn_text": "Jetzt bestellen",
+            "btn_link": "shopify:\/\/products\/eukalyptus-bettwasche-deep-blue",
+            "btn_style": "primary btn--small",
+            "btn_text_2": "",
+            "btn_link_2": "",
+            "btn_style_2": "secondary"
+          }
+        },
+        "1660033623a7b35383-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Clean_New_models_and_rooms_mid_july_16.07.25.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/RoyalGreenModelMobileV1.jpg",
+            "bg_position": "center-center",
+            "overlay_opacity": 0,
+            "text_width": "full",
+            "text_position": "bottom-left",
+            "text_color": "text-light",
+            "title": "Royal Green",
+            "text": "Luxuriös & Edel",
+            "btn_text": "Jetzt bestellen",
+            "btn_link": "shopify:\/\/products\/eukalyptus-bettwasche-royal-green",
+            "btn_style": "primary btn--small",
+            "btn_text_2": "",
+            "btn_link_2": "",
+            "btn_style_2": "secondary"
+          }
+        },
+        "1660033623a7b35383-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/New_Autumn_Ads_Berry_Red_02.09.24_1.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/Hero_Image_916_3.png",
+            "bg_position": "center-center",
+            "overlay_opacity": 0,
+            "text_width": "full",
+            "text_position": "bottom-left",
+            "text_color": "text-light",
+            "title": "Berry Red",
+            "text": "Kraftvoll & Einzigartig",
+            "btn_text": "Jetzt bestellen",
+            "btn_link": "shopify:\/\/products\/eukalyptus-bettwasche-berry-red",
+            "btn_style": "primary btn--small",
+            "btn_text_2": "",
+            "btn_link_2": "",
+            "btn_style_2": "secondary"
+          }
+        },
+        "6eecd388-a305-47ab-8169-6a049e95ea46": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/NighrGreyModelV3.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/7_49d21cb0-ae0f-4786-8046-50d24ab1fd89.png",
+            "bg_position": "center-center",
+            "overlay_opacity": 0,
+            "text_width": "full",
+            "text_position": "bottom-left",
+            "text_color": "text-light",
+            "title": "Night Grey",
+            "text": "Stilvoll & Modern",
+            "btn_text": "Jetzt bestellen",
+            "btn_link": "shopify:\/\/products\/bettwasche-set-night-grey",
+            "btn_style": "primary btn--small",
+            "btn_text_2": "",
+            "btn_link_2": "",
+            "btn_style_2": "secondary"
+          }
+        }
+      },
+      "block_order": [
+        "1660033623a7b35383-0",
+        "1660033623a7b35383-2",
+        "1660033623a7b35383-1",
+        "6eecd388-a305-47ab-8169-6a049e95ea46"
+      ],
+      "disabled": true,
+      "settings": {
+        "wrapper": "normal",
+        "add_spacing": true,
+        "accordion_height": "six-fifty-height",
+        "heading_size": 100
+      }
+    },
+    "section_overlapping_images_8GWVj9": {
+      "type": "section-overlapping-images",
+      "settings": {
+        "text_position": "right",
+        "text_alignment": "center",
+        "images_width": 500,
+        "images_offset": 60,
+        "image_1": "shopify:\/\/shop_images\/RoyalGreenV2.png",
+        "image_1_position": "center-center",
+        "image_link_1": "shopify:\/\/products\/eukalyptus-bettwasche-royal-green",
+        "image_2_position": "center-bottom",
+        "image_link_2": "shopify:\/\/products\/eukalyptus-bettwasche-royal-green",
+        "hide_image_2": false,
+        "heading": "Luxuriöse Bettwäsche. Hergestellt in Portugal.",
+        "description": "<p>Entdecke unseren Bestseller in \"Royal Green\". Ein frisches & elegantes Design, das sich ideal mit jedem Einrichtungsstil kombinieren lässt!<\/p>",
+        "button_text": "JETZT BESTELLEN",
+        "button_link": "shopify:\/\/products\/eukalyptus-bettwasche-royal-green",
+        "button_style": "secondary btn--small",
+        "video_btn_text": "",
+        "video_btn_url": "",
+        "bg_color": "#f4eee8"
+      }
+    },
+    "section_overlapping_images_7dPjbg": {
+      "type": "section-overlapping-images",
+      "disabled": true,
+      "settings": {
+        "text_position": "left",
+        "text_alignment": "center",
+        "images_width": 750,
+        "images_offset": 60,
+        "image_1": "shopify:\/\/shop_images\/Das_besondere_an_unserer_Bettwasche._3.png",
+        "image_1_position": "center-center",
+        "image_link_1": "",
+        "image_2_position": "center-center",
+        "image_link_2": "",
+        "hide_image_2": false,
+        "heading": "Wie Cozy Heaven den Schlaf verbessert.",
+        "description": "",
+        "button_text": "",
+        "button_link": "",
+        "button_style": "primary",
+        "video_btn_text": "Video abspielen",
+        "video_btn_url": "https:\/\/youtu.be\/vc35vVkUjyw",
+        "bg_color": ""
+      }
+    },
+    "307a6b4c-6033-4959-94c9-1ee6cc1a805a": {
+      "type": "section-grid",
+      "blocks": {
+        "template--18888626766166__307a6b4c-6033-4959-94c9-1ee6cc1a805a-1687547698b893c7ea-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/3_18df3734-ead0-4601-a849-253d8ab310ca.png",
+            "bg_position": "center-center",
+            "overlay_opacity": 10,
+            "text_position": "center",
+            "subheading": "",
+            "title": "",
+            "text": "",
+            "button_text": "",
+            "link": "",
+            "secondary_button_text": "",
+            "secondary_button_link": "",
+            "text_color": "text-light"
+          }
+        }
+      },
+      "block_order": [
+        "template--18888626766166__307a6b4c-6033-4959-94c9-1ee6cc1a805a-1687547698b893c7ea-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "250",
+        "wrapper": "normal",
+        "add_spacing": true,
+        "heading_size": 110,
+        "button_style": "secondary btn--small",
+        "secondary_button_style": "secondary btn--small",
+        "bg_color": "",
+        "enable_slider_mobile": true
+      }
+    },
+    "2e5e0596-bdc4-483c-963e-a82a37a26960": {
+      "type": "section-products-list",
+      "blocks": {
+        "template--18888626766166__2e5e0596-bdc4-483c-963e-a82a37a26960-product-1": {
+          "type": "product",
+          "settings": {
+            "product": "singles-day-bundle",
+            "title": "Limitiert! Singles Day Bundle ❤️",
+            "product_description": "",
+            "button_text": "JETZT SPAREN",
+            "show_second_image": false
+          }
+        }
+      },
+      "block_order": [
+        "template--18888626766166__2e5e0596-bdc4-483c-963e-a82a37a26960-product-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "⚡️ Nur kurz! Das perfekte Bundle zum Sparpreis! ⚡️",
+        "wrapper": "normal",
+        "heading_size": 120,
+        "button_style": "secondary btn--small",
+        "image_aspect_ratio": 1,
+        "bg_color": "#f4eee8"
+      }
+    },
+    "section_products_list_6bDkxx": {
+      "type": "section-products-list",
+      "blocks": {
+        "product_YaaWME": {
+          "type": "product",
+          "settings": {
+            "product": "cozy-couple-bundle-night-grey",
+            "title": "Unser Bestseller \"Night Grey\"",
+            "product_description": "🥰 Perfekt für alle Paare! Unser \"𝗖𝗼𝘇𝘆 𝗖𝗼𝘂𝗽𝗹𝗲 𝗕𝘂𝗻𝗱𝗹𝗲\" enthält Alles, was ihr zu zweit benötigt. Außerdem könnt ihr dabei traumhaft sparen. Also kuschelt euch ein und macht's euch gemütlich mit unserem Doppelset!",
+            "button_text": "JETZT BIS ZU -30% SPAREN",
+            "show_second_image": false
+          }
+        }
+      },
+      "block_order": [
+        "product_YaaWME"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "🔥 Cozy Herbst SALE! Spare jetzt bis zu 30% 🔥",
+        "wrapper": "normal",
+        "heading_size": 120,
+        "button_style": "secondary",
+        "image_aspect_ratio": 1,
+        "bg_color": "#f4eee8"
+      }
+    },
+    "1659704233913b166d": {
+      "type": "section-image-with-text",
+      "settings": {
+        "section_height": "seven-fifty-height",
+        "text_position": "right",
+        "wrapper": "normal",
+        "image": "shopify:\/\/shop_images\/HerbstDeepBlueModelV2.jpg",
+        "image_background": false,
+        "bg_position": "center-center",
+        "text_alignment": "left",
+        "subheading": "Kuschelig. Luxuriös. Nachhaltig.",
+        "heading": "Bist du bereit für ein neues Schlafgefühl?",
+        "heading_size": 100,
+        "text": "<p>Mal ehrlich: So eine Bettwäsche hattest du noch nie. Ultra kuschelig, edel glänzend und zu 100% aus Lyocell (TENCEL™). Wer einmal darin geschlafen hat, will nichts anderes mehr. Du wirst begeistert sein.<\/p>",
+        "button_text": "JETZT 30 NÄCHTE TESTEN",
+        "button_link": "shopify:\/\/products\/eukalyptus-bettwasche-berry-red",
+        "button_style": "secondary",
+        "video_url": "",
+        "bg_color": ""
+      }
+    },
+    "a651c8a5-cd6f-42b3-9163-267ac691b4cd": {
+      "type": "section-text",
+      "blocks": {
+        "template--18888626766166__a651c8a5-cd6f-42b3-9163-267ac691b4cd-subheading-1": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading<\/p>",
+            "size": 100
+          }
+        },
+        "3deb885f-5749-4b5c-a0dd-06334b1b253e": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/wa.png",
+            "image_width": 60,
+            "image_link": "https:\/\/waurl.me\/gtg-dver-"
+          }
+        },
+        "template--18888626766166__a651c8a5-cd6f-42b3-9163-267ac691b4cd-heading-1": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>Melde dich zum WhatsApp Newsletter an und erhalte einen 10€ Rabatt Code!<\/p>",
+            "size": 100
+          }
+        },
+        "template--18888626766166__a651c8a5-cd6f-42b3-9163-267ac691b4cd-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Du erhältst exklusive Angebote und kannst vor allen anderen die neuesten Produkte und Farben shoppen.<\/p>",
+            "size": 100
+          }
+        },
+        "template--18888626766166__a651c8a5-cd6f-42b3-9163-267ac691b4cd-button-1": {
+          "type": "button",
+          "settings": {
+            "btn_text": "JETZT ANMELDEN",
+            "btn_link": "https:\/\/waurl.me\/gtg-dver-",
+            "btn_style": "secondary"
+          }
+        }
+      },
+      "block_order": [
+        "template--18888626766166__a651c8a5-cd6f-42b3-9163-267ac691b4cd-subheading-1",
+        "3deb885f-5749-4b5c-a0dd-06334b1b253e",
+        "template--18888626766166__a651c8a5-cd6f-42b3-9163-267ac691b4cd-heading-1",
+        "template--18888626766166__a651c8a5-cd6f-42b3-9163-267ac691b4cd-text-1",
+        "template--18888626766166__a651c8a5-cd6f-42b3-9163-267ac691b4cd-button-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "text_position": "center",
+        "wrapper": "narrow",
+        "padding": "standard-padding",
+        "bg_color": "#e8d6ca",
+        "text_color": "text-dark"
+      }
+    },
+    "section_text_pfWiLf": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_jw6Lxt": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading<\/p>",
+            "size": 100
+          }
+        },
+        "image_Eh6Cdi": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/wa.png",
+            "image_width": 60,
+            "image_link": "https:\/\/api.whatsapp.com\/send\/?phone=+4915147851175&text=Hey%20COZY%20HEAVEN%2C%20ich%20m%C3%B6chte%20gerne%20einen%2010%25%20Rabatt%20Code%20erhalten!"
+          }
+        },
+        "heading_94nfcn": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>Melde dich zum WhatsApp Newsletter an und erhalte einen 15% Rabatt Code!<\/p>",
+            "size": 100
+          }
+        },
+        "text_6JErTH": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "size": 100
+          }
+        },
+        "button_JypfiA": {
+          "type": "button",
+          "settings": {
+            "btn_text": "ZUR KONTAKT SEITE",
+            "btn_link": "shopify:\/\/pages\/kontakt-und-faq-neu",
+            "btn_style": "secondary"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_jw6Lxt",
+        "image_Eh6Cdi",
+        "heading_94nfcn",
+        "text_6JErTH",
+        "button_JypfiA"
+      ],
+      "disabled": true,
+      "settings": {
+        "text_position": "center",
+        "wrapper": "narrow",
+        "padding": "standard-padding",
+        "bg_color": "#e8d6ca",
+        "text_color": "text-dark"
+      }
+    },
+    "newsletter": {
+      "type": "section-newsletter",
+      "disabled": true,
+      "settings": {
+        "flex_align": "align--middle-center",
+        "wrapper": "normal",
+        "text_color": "text-dark",
+        "title": "Melde dich zum Newsletter an und erhalte 10% Rabatt!",
+        "text": "<p>Du erhälst exklusive Angebote und kannst vor allen Anderen die neuesten Produkte shoppen.<\/p>",
+        "subtext": "<p>Ja, ich möchte regelmäßig den Newsletter zu Eukalyptus Bettwäsche von <br\/>COZY HEAVEN per E-Mail erhalten. Diese Einwilligung kann ich jederzeit <br\/>im <a href=\"\/pages\/kontakt-und-faq-neu\" title=\"Kontakt & FAQ\">Kontaktformular<\/a> oder am Ende jeder E-Mail widerrufen<\/p>",
+        "extra_fields": "",
+        "button_text": "",
+        "bg_color": "#e8d6ca",
+        "image_height": "three-fifty-height",
+        "image_position": "center-center",
+        "overlay_opacity": 10
+      }
+    },
+    "16599469170824d4ad": {
+      "type": "section-image-with-text",
+      "settings": {
+        "section_height": "seven-fifty-height",
+        "text_position": "right",
+        "wrapper": "normal",
+        "image": "shopify:\/\/shop_images\/pexels-olena-bohovyk-8067158.jpg",
+        "image_background": false,
+        "bg_position": "left-center",
+        "text_alignment": "left",
+        "subheading": "Schlafen mit gutem Gewissen",
+        "heading": "Warum ist Lyocell Bettwäsche so umweltfreundlich?",
+        "heading_size": 100,
+        "text": "<p>Zum Einen benötigt das verwendete Holz zum Wachsen viel weniger Bewässerung. Zum Anderen wird bei der Herstellung der Faser ein innoavatives Lösungsmittel eingesetzt, das später fast vollständig wiederverwendet wird. Die EU zeichnete das innovative Herstllungsverfahren von TENCEL Lyocell mit dem Europäischen Umweltpreis aus. Zudem ist das Material biologisch abbaubar.<\/p>",
+        "button_text": "Mehr über das Material",
+        "button_link": "shopify:\/\/pages\/warum-eukalyptus",
+        "button_style": "secondary",
+        "video_url": "",
+        "bg_color": ""
+      }
+    },
+    "16608227954eab7256": {
+      "type": "section-overlapping-images",
+      "settings": {
+        "text_position": "right",
+        "text_alignment": "left",
+        "images_width": 750,
+        "images_offset": 60,
+        "image_1": "shopify:\/\/shop_images\/WhatsApp_Image_2022-08-16_at_22.19.36.jpg",
+        "image_1_position": "right-center",
+        "image_link_1": "",
+        "image_2_position": "center-center",
+        "image_link_2": "",
+        "hide_image_2": false,
+        "heading": "Unsere Story",
+        "description": "<p>Hey, wir sind Thomas, Linus & Fabian - beste Freunde und Gründer von COZY HEAVEN aus Heidelberg. Vor einiger Zeit kamen wir auf das Thema Schlaf & Bettwäsche. Es zeigte sich schnell, dass keiner von uns wirklich überzeugt von seiner damaligen Bettwäsche war, obwohl wir sogar 1\/3 unseres Lebens darin verbringen. Die Idee war geboren: Eine luxuriöse, ultra kuschelige Bettwäsche, die nachhaltiger ist als als herkömmliche Stoffe. Nach zahlreichen Tests war die Lösung gefunden: Hochwertige Bettwäsche aus 100% Lyocell (TENCEL™). Gewonnen aus Eukalyptus und anderen Hölzern und fair produziert in Portugal.<\/p>",
+        "button_text": "",
+        "button_link": "",
+        "button_style": "primary",
+        "video_btn_text": "",
+        "video_btn_url": "",
+        "bg_color": "#e8d6ca"
+      }
+    },
+    "section_overlapping_images_bPcnFQ": {
+      "type": "section-overlapping-images",
+      "disabled": true,
+      "settings": {
+        "text_position": "right",
+        "text_alignment": "center",
+        "images_width": 750,
+        "images_offset": 60,
+        "image_1": "shopify:\/\/shop_images\/1123.jpg",
+        "image_1_position": "center-center",
+        "image_link_1": "",
+        "image_2_position": "center-center",
+        "image_link_2": "",
+        "hide_image_2": false,
+        "heading": "",
+        "description": "",
+        "button_text": "",
+        "button_link": "",
+        "button_style": "primary",
+        "video_btn_text": "Video abspielen",
+        "video_btn_url": "https:\/\/www.youtube.com\/watch?v=v5sH0VVkP7U&t=33s",
+        "bg_color": ""
+      }
+    }
+  },
+  "order": [
+    "slideshow-0",
+    "hero_banner_KYm4Tk",
+    "a58f6d2c-d854-49c6-81eb-44c2a4eac2e1",
+    "1654162120fd1f660a",
+    "products_slider_F4zyXJ",
+    "section_overlapping_images_VfVjTm",
+    "section_overlapping_images_i7HWcX",
+    "products-list",
+    "section_overlapping_images_YLhqid",
+    "169789958649fcc456",
+    "grid-2",
+    "16600336234a0559f0",
+    "section_overlapping_images_8GWVj9",
+    "section_overlapping_images_7dPjbg",
+    "307a6b4c-6033-4959-94c9-1ee6cc1a805a",
+    "2e5e0596-bdc4-483c-963e-a82a37a26960",
+    "section_products_list_6bDkxx",
+    "1659704233913b166d",
+    "a651c8a5-cd6f-42b3-9163-267ac691b4cd",
+    "section_text_pfWiLf",
+    "newsletter",
+    "16599469170824d4ad",
+    "16608227954eab7256",
+    "section_overlapping_images_bPcnFQ"
+  ]
+}

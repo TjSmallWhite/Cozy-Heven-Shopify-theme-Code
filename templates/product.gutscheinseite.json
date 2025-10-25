@@ -1,0 +1,928 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "product",
+      "blocks": {
+        "d1e34020-f9a9-4024-9bf2-853c0a071765": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "<p>🎉<strong>SPARE ZUSÄTZLICH 15% - CODE: YEAR23</strong>🎊<br/></p>",
+            "text_alignment": "left"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "subheading": "none",
+            "link": "",
+            "show_rating": false,
+            "show_rating_count": false
+          }
+        },
+        "af92d618-dfd1-402b-92f0-0650e8178f7b": {
+          "type": "icon",
+          "disabled": true,
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "#1da449",
+            "icon_width": 20,
+            "icon_text": "100% Eukalyptusfaser (TENCEL™ Lyocell)",
+            "text_size": 90,
+            "width": "full",
+            "text_alignment": "left",
+            "bg_color": "#e7eafc",
+            "remove_padding": true
+          }
+        },
+        "c4a48162-a541-44d6-928e-16ac9da9b772": {
+          "type": "icon",
+          "disabled": true,
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "#1da449",
+            "icon_width": 20,
+            "icon_text": "Himmlisch weich & kuschelig",
+            "text_size": 90,
+            "width": "full",
+            "text_alignment": "left",
+            "bg_color": "#e7eafc",
+            "remove_padding": true
+          }
+        },
+        "85a23b27-3558-4c94-b58d-cf0104e3f5b1": {
+          "type": "icon",
+          "disabled": true,
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "#1da449",
+            "icon_width": 20,
+            "icon_text": "Nie mehr zu kalt oder zu warm",
+            "text_size": 90,
+            "width": "full",
+            "text_alignment": "left",
+            "bg_color": "#e7eafc",
+            "remove_padding": true
+          }
+        },
+        "0a77e004-7877-4365-8696-f50c192c60e1": {
+          "type": "icon",
+          "disabled": true,
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "#1da449",
+            "icon_width": 20,
+            "icon_text": "30 Nächte Probeschlafen",
+            "text_size": 90,
+            "width": "full",
+            "text_alignment": "left",
+            "bg_color": "#e7eafc",
+            "remove_padding": true
+          }
+        },
+        "0950ad1c-87bc-4f6e-ab97-723565f7d920": {
+          "type": "icon",
+          "disabled": true,
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "#1da449",
+            "icon_width": 20,
+            "icon_text": "Kostenloser Versand & Retoure",
+            "text_size": 90,
+            "width": "full",
+            "text_alignment": "left",
+            "bg_color": "#e7eafc",
+            "remove_padding": true
+          }
+        },
+        "form": {
+          "type": "form",
+          "settings": {
+            "info_page": "",
+            "info_page_title_override": "",
+            "show_labels": true,
+            "show_quantity": true,
+            "show_payment_button": false,
+            "enable_subscriptions_selectors": true
+          }
+        },
+        "73904f7a-c258-4bca-a773-d13647aba347": {
+          "type": "text",
+          "settings": {
+            "title": "<p></p>",
+            "text_alignment": "left"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "359ebf3b-ab93-4ecf-b9e6-40ba8399b6d6": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "<p>✅ 100% Eukalyptusfaser (TENCEL™ Lyocell)</p><p>✅ Himmlisch weich & kuschelig</p><p>✅ Nie mehr zu kalt oder zu warm</p><p>✅ Praktischer Qualitätsreißverschluss</p><p>✅ 30 Nächte Probeschlafen</p><p>✅ Kostenloser Versand & Retoure</p>",
+            "text_alignment": "left"
+          }
+        },
+        "8ea193bd-7235-477b-8f7a-c74b295215ae": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "<p>🌿 100% Eukalyptusfaser (TENCEL™ Lyocell)</p><p>✔️ Antibakteriell & für Allergiker geeignet</p><p>🪶 Himmlisch weich & kuschelig</p><p>🌡️ Nie mehr zu kalt oder zu warm</p><p>✨ Luxuriöser & langanhaltender Glanz</p><p>🇵🇹 Nachhaltig hergestellt in Portugal</p><p>😴 30 Nächte Probeschlafen!</p><p>📦 Kostenloser Versand & Retoure</p>",
+            "text_alignment": "left"
+          }
+        },
+        "2ce2a832-3fa0-4907-b8fb-92905fee8b2e": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<img src=\"{{ 'ButtonField.png' | asset_url }}\" />"
+          }
+        },
+        "72ae6445-e48d-4776-a65b-09264c224fcf": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "<p>Hier gehts zu den Einzelsets und Größen</p>",
+            "text_alignment": "left"
+          }
+        },
+        "upsell": {
+          "type": "upsell",
+          "settings": {
+            "product": "{{ product.metafields.custom.violet_bundle.value }}"
+          }
+        },
+        "share-button": {
+          "type": "share-button",
+          "disabled": true,
+          "settings": {
+            "text": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "d1e34020-f9a9-4024-9bf2-853c0a071765",
+        "title",
+        "af92d618-dfd1-402b-92f0-0650e8178f7b",
+        "c4a48162-a541-44d6-928e-16ac9da9b772",
+        "85a23b27-3558-4c94-b58d-cf0104e3f5b1",
+        "0a77e004-7877-4365-8696-f50c192c60e1",
+        "0950ad1c-87bc-4f6e-ab97-723565f7d920",
+        "form",
+        "73904f7a-c258-4bca-a773-d13647aba347",
+        "description",
+        "359ebf3b-ab93-4ecf-b9e6-40ba8399b6d6",
+        "8ea193bd-7235-477b-8f7a-c74b295215ae",
+        "2ce2a832-3fa0-4907-b8fb-92905fee8b2e",
+        "72ae6445-e48d-4776-a65b-09264c224fcf",
+        "upsell",
+        "share-button"
+      ],
+      "custom_css": [
+        ".inventory-new{display:none!important;}"
+      ],
+      "settings": {
+        "test_class": "",
+        "wrapper": "normal",
+        "image_size": "medium",
+        "enable_zoom": true,
+        "enable_video_looping": false,
+        "bg_color": "#ffffff"
+      }
+    },
+    "c882e340-fb8f-4a62-b1c5-c92c5e2296b8": {
+      "type": "section-marquee",
+      "blocks": {
+        "template--16572707209464__c882e340-fb8f-4a62-b1c5-c92c5e2296b8-1668169513a093376d-0": {
+          "type": "message",
+          "settings": {
+            "message": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        },
+        "template--16572707209464__c882e340-fb8f-4a62-b1c5-c92c5e2296b8-1668169513a093376d-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>🎉 <strong>SPARE JETZT ZUSÄTZLICH 15% MIT DEM CODE: YEAR23</strong> 🎊</p>",
+            "icon_name": "none",
+            "icon_color": "",
+            "icon_width": 20,
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        },
+        "template--16572707209464__c882e340-fb8f-4a62-b1c5-c92c5e2296b8-1668169513a093376d-2": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p></p>",
+            "icon_name": "none",
+            "icon_color": "",
+            "icon_width": 20,
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        }
+      },
+      "block_order": [
+        "template--16572707209464__c882e340-fb8f-4a62-b1c5-c92c5e2296b8-1668169513a093376d-0",
+        "template--16572707209464__c882e340-fb8f-4a62-b1c5-c92c5e2296b8-1668169513a093376d-1",
+        "template--16572707209464__c882e340-fb8f-4a62-b1c5-c92c5e2296b8-1668169513a093376d-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "#000000",
+        "color": "#ffffff",
+        "layout": "marquee",
+        "padding": 20,
+        "slider_speed": 7,
+        "marquee_speed": 100,
+        "text_size": 150,
+        "message_spacing": 25
+      }
+    },
+    "16642719111a95bc1b": {
+      "type": "section-columns",
+      "blocks": {
+        "1664271911533f30ce-0": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/custom_resized_c24c74da-80c1-434a-ac91-303d9991b0a6_Cropped.jpg",
+            "bg_position": "center-center",
+            "title": "𝗦𝗮𝗻𝗳𝘁 𝘇𝘂 𝗛𝗮𝘂𝘁 𝘂𝗻𝗱 𝗛𝗮𝗮𝗿",
+            "text": "<p>Die geschmeidigen Eukalyptusfasern sind ideal geeignet für empfindliche Haut. Durch ihre sanfte Oberfläche beugen sie Haarbruch & Falten vor.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "text",
+            "show_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "1664271911533f30ce-1": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/custom_resized_bda26ad9-a3e6-42fd-89ac-7e20c47855b4.jpg",
+            "bg_position": "center-center",
+            "title": "𝗪𝗶𝗿𝗱 𝗺𝗶𝘁 𝗷𝗲𝗱𝗲𝗺 𝗪𝗮𝘀𝗰𝗵𝗲𝗻 𝘄𝗲𝗶𝗰𝗵𝗲𝗿",
+            "text": "<p>Eukalyptusfasern sind extrem weich & viel geschmeidiger als Baumwolle. Das Beste: Die Bettwäsche wird mit jedem Waschen noch weicher.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "text",
+            "show_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "1664271911533f30ce-2": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/custom_resized_d3cac18a-efae-4be9-808a-9ee0498b3b62_Cropped.jpg",
+            "bg_position": "center-center",
+            "title": "𝗡𝗶𝗲 𝗺𝗲𝗵𝗿 𝘇𝘂 𝗸𝗮𝗹𝘁 𝗼𝗱𝗲𝗿 𝘇𝘂 𝘄𝗮𝗿𝗺",
+            "text": "<p>Atmungsaktive Fasern nehmen die Feuchtigkeit effizient auf und geben sie schnell wieder an die Luft ab. So bleibst du angenehm warm & trocken.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "text",
+            "show_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "1664271911533f30ce-3": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/1_fe6ec845-b103-45be-a557-a3fb2c8816ae.png",
+            "bg_position": "center-center",
+            "title": "𝗛𝗲𝗺𝗺𝘁 𝗕𝗮𝗸𝘁𝗲𝗿𝗶𝗲𝗻 𝘂𝗻𝗱 𝗠𝗶𝗹𝗯𝗲𝗻",
+            "text": "<p>Das antibakterielle Material hemmt Bakterien, Milben & Gerüche. So bleibt dein Bett länger frisch. Es ist damit auch ideal für Allergiker geeignet.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "text",
+            "show_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "ad6d1ee0-60e8-45c0-97bc-776699b5ab8b": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/custom_resized_2cb29847-441e-4b08-9ced-f43c25a8e5f3_Cropped_1.jpg",
+            "bg_position": "center-center",
+            "title": "𝗘𝗱𝗹𝗲𝗿 𝘂𝗻𝗱 𝗹𝗮𝗻𝗴𝗮𝗻𝗵𝗮𝗹𝘁𝗲𝗻𝗱𝗲𝗿 𝗚𝗹𝗮𝗻𝘇",
+            "text": "<p>Die glatte Oberfläche der Eukalyptusfasern verleiht der Bettwäsche einen luxuriösen Glanz, der auch nach unzähligen Wäschen noch begeistert.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "text",
+            "show_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        }
+      },
+      "block_order": [
+        "1664271911533f30ce-0",
+        "1664271911533f30ce-1",
+        "1664271911533f30ce-2",
+        "1664271911533f30ce-3",
+        "ad6d1ee0-60e8-45c0-97bc-776699b5ab8b"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Das macht unsere Bettwäsche so himmlisch.",
+        "wrapper": "normal",
+        "columns": 3,
+        "videowise": "",
+        "bg_color": "#e8d6ca",
+        "align_text": "text-left",
+        "equalize_height": true,
+        "image_aspect_ratio": 1,
+        "show_images": true
+      }
+    },
+    "icons": {
+      "type": "section-icons-row",
+      "blocks": {
+        "icon-0": {
+          "type": "text",
+          "settings": {
+            "icon_name": "truck",
+            "icon_image": "shopify://shop_images/pngwing.com.png",
+            "title": "Nachhaltig & Innovativ",
+            "text": "<p>Aus 100% Eukalyptusfasern (TENCEL™ Lyocell). Spart tausende Liter Wasser pro Set. Ausgezeichnet mit dem EU Umweltpreis.</p>"
+          }
+        },
+        "icon-2": {
+          "type": "text",
+          "settings": {
+            "icon_name": "heart",
+            "title": "Ultra kuschelig",
+            "text": "<p>Die feinen Eukalyptusfasern sind extrem weich & geschmeidig. Sie liegen sanft auf der Haut. Das Beste: Die Bettwäsche wird mit jedem Waschen noch weicher.</p>"
+          }
+        },
+        "790105ba-8bd1-4058-98ab-cdbe00d4145b": {
+          "type": "text",
+          "settings": {
+            "icon_name": "star",
+            "title": "Besser schlafen",
+            "text": "<p>Nie zu kalt oder zu warm. Die Feuchtigkeit wird schnell aufgenommen & abgegeben. So bleibst du angenehm kühl & trocken.</p>"
+          }
+        },
+        "icon-1": {
+          "type": "text",
+          "settings": {
+            "icon_name": "refresh-cw",
+            "title": "30 Nächte Probeschlafen",
+            "text": "<p>Überzeuge dich von unserer Bettwäsche - oder erhalte dein Geld zurück. Kostenloser Versand & Retoure inklusive.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon-0",
+        "icon-2",
+        "790105ba-8bd1-4058-98ab-cdbe00d4145b",
+        "icon-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "alignment": "center",
+        "columns": 4,
+        "icons_width": 65,
+        "bg_color": "#ffffff",
+        "box_color": "#e7eafc",
+        "text_color": "#333333"
+      }
+    },
+    "overlapping-images-1": {
+      "type": "section-overlapping-images",
+      "disabled": true,
+      "settings": {
+        "text_position": "left",
+        "text_alignment": "center",
+        "images_width": 750,
+        "images_offset": 60,
+        "image_1_position": "center-center",
+        "image_link_1": "",
+        "image_2_position": "center-center",
+        "image_link_2": "",
+        "hide_image_2": false,
+        "heading": "Unser Versprechen",
+        "description": "<p>Besserer Schlaf für euch und dabei nachhaltiger für die Umwelt!</p>",
+        "button_text": "",
+        "button_link": "",
+        "button_style": "primary",
+        "video_btn_text": "",
+        "video_btn_url": "",
+        "bg_color": ""
+      }
+    },
+    "testimonials": {
+      "type": "section-testimonials",
+      "blocks": {
+        "testimonial-block-text": {
+          "type": "text",
+          "settings": {
+            "heading": "Von vielen getestet & geliebt! Unsere Kundenbewertungen.",
+            "text_size": 125,
+            "subheading": "<p>⭐⭐⭐⭐⭐</p><p>4.9 / 5 </p>",
+            "block_color": "#000000",
+            "text_color": "text-light",
+            "text_alignment": "text-left"
+          }
+        },
+        "testimonial-block-0": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": 5,
+            "text": "<p>Die Bettwäsche ist kuscheliger als ich es erwartet hatte. Wirklich mega weich. Man freut sich jeden Abend sich wieder reinzukuscheln.</p>",
+            "customer_name": "Marie",
+            "subheading": "<p>Berlin</p>"
+          }
+        },
+        "testimonial-block-1": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": 5,
+            "text": "<p>Ich habe mich für Dunkelgrau entschieden und bin echt begeistert 😍 Soooo schön und dann noch dieser Glanz.</p>",
+            "customer_name": "Samira",
+            "subheading": "<p>Frankfurt</p>"
+          }
+        },
+        "testimonial-block-2": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": 5,
+            "text": "<p>Wir hatten noch nie so eine kuschelige Bettwäsche! Mein Freund ist auch mega happy damit. Er sagt, dass er endlich nicht mehr nachts schwitzt. Einfach super 👍🏻</p>",
+            "customer_name": "Caro",
+            "subheading": "<p>Bonn</p>"
+          }
+        },
+        "testimonial-block-3": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": 5,
+            "text": "<p>Hatte bei dem Preis zunächst Bedenken, aber nach 2 Wochen Test muss ich sagen: Es lohnt sich! Es ist gemütlicher als alles, was ich davor hatte. Ich lege nun mal Wert auf Nachhaltigkeit auch wenn es dafür teurer ist. Das ist es mir wert.</p>",
+            "customer_name": "Anna",
+            "subheading": "<p>Pirmasens</p>"
+          }
+        },
+        "28b94295-7fa7-4dab-88d5-d420adb3f324": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": 5,
+            "text": "<p>Mein Freund und ich haben uns das Doppelset in weiß gekauft und finden es echt mega! Das Material ist sehr weich und irgendwie glänzt es voll schön ✨✨</p>",
+            "customer_name": "Marie",
+            "subheading": "<p>Würzburg</p>"
+          }
+        },
+        "5e20ce56-d070-4a68-9198-27451f5c6563": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": 5,
+            "text": "<p>Habe die Bettwäsche jetzt schon mehrfach gewaschen und es stimmt! 😮 Sie wird danach wirklich noch weicher. Das ist der Hammer. Für mich hat sich der Kauf sehr gelohnt.</p>",
+            "customer_name": "Laura",
+            "subheading": "<p>Iserlohn</p>"
+          }
+        },
+        "90830a1e-840f-480a-8935-52f80be5ab2e": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": 5,
+            "text": "<p>Meine Freundin ist begeistert und ich auch! Habe ihr das Cozy Couple Set geschenkt. Seit dem wollen wir das Bett nicht mehr mit was Anderem beziehen 😛 Wie der Name schon sagt: Das ist echt krass cozy!</p>",
+            "customer_name": "Lukas",
+            "subheading": "<p>Hildesheim</p>"
+          }
+        },
+        "60bbb54a-3ec8-4856-85b7-e943338861ff": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": 4,
+            "text": "<p>Tolle Bettwäsche! Das Material fühlt sich weich und hochwertig an. Leider nicht so günstig für mich als Studentin, aber Qualität hat wohl seinen Preis in dem Fall.</p>",
+            "customer_name": "Helena",
+            "subheading": "<p>Marburg</p>"
+          }
+        },
+        "9aec0d23-bf92-401e-8799-f281b442c69e": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": 5,
+            "text": "<p>Ich liebe diese Bettwäsche!! Sie ist echt sowas von cozy 💖 Sie ist ganz leicht und sanft wie eine Feder. Und sie kratzt auch nicht wie andere Stoffe.</p>",
+            "customer_name": "Monika",
+            "subheading": "<p>Friedberg</p>"
+          }
+        },
+        "1f9b605a-a4ca-4efb-b344-6cc113e6285a": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": 4,
+            "text": "<p>Grundsätzlich tolle Bettwäsche und schöner Stoff. Ich liebe die lila Farbe. Leider hatte ich versehentlich eine falsche Farbe bekommen. Der Kundenservice war aber sehr schnell und sehr hilfsbereit :)</p>",
+            "customer_name": "Sarah",
+            "subheading": "<p>Nürnberg</p>"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial-block-text",
+        "testimonial-block-0",
+        "testimonial-block-1",
+        "testimonial-block-2",
+        "testimonial-block-3",
+        "28b94295-7fa7-4dab-88d5-d420adb3f324",
+        "5e20ce56-d070-4a68-9198-27451f5c6563",
+        "90830a1e-840f-480a-8935-52f80be5ab2e",
+        "60bbb54a-3ec8-4856-85b7-e943338861ff",
+        "9aec0d23-bf92-401e-8799-f281b442c69e",
+        "1f9b605a-a4ca-4efb-b344-6cc113e6285a"
+      ],
+      "settings": {
+        "title": "Was unsere Kunden begeistert.",
+        "text_size": 100,
+        "text_alignment": "text-left",
+        "wrapper": "full",
+        "bg_color": "#fafafa"
+      }
+    },
+    "1664261522240dabb3": {
+      "type": "section-columns",
+      "blocks": {
+        "1664261522892f9b82-0": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/custom_resized_85f8c626-4a98-463c-8a65-790a98928ef8.jpg",
+            "bg_position": "center-center",
+            "title": "𝗥𝗲𝗱𝘂𝘇𝗶𝗲𝗿𝘁𝗲𝗿 𝗪𝗮𝘀𝘀𝗲𝗿𝘃𝗲𝗿𝗯𝗿𝗮𝘂𝗰𝗵",
+            "text": "<p>Eukalyptus benötigt zum Wachsen keine künstliche Bewässerung. Zudem wird bei der Herstellung der Faser ein ungiftiges Lösungsmittel eingesetzt, das später zu 99,7% wiederverwendet wird. Im Vergleich zu Baumwolle spart das 4.500L Wasser pro Set!</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "text",
+            "show_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "1664261522892f9b82-1": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/pexels-olena-bohovyk-8067158.jpg",
+            "bg_position": "center-center",
+            "title": "𝗭𝗲𝗿𝘁𝗶𝗳𝗶𝘇𝗶𝗲𝗿𝘁𝗲 𝗙𝗼𝗿𝘀𝘁𝘄𝗶𝗿𝘀𝗰𝗵𝗮𝗳𝘁 𝗮𝘂𝘀 𝗘𝘂𝗿𝗼𝗽𝗮",
+            "text": "<p>Unser Holz stammt aus FSC® und PEFC™ zertifiziertem Waldanbau, dessen Fläche nicht zur Landwirtschaft geeignet ist. Wir nehmen also weder den Koalas noch den Menschen das Holz weg :)</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "text",
+            "show_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "1664261522892f9b82-2": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/pexels-muffin-creatives-2203683.jpg",
+            "bg_position": "center-center",
+            "title": "𝗕𝗶𝗼𝗹𝗼𝗴𝗶𝘀𝗰𝗵 𝗮𝗯𝗯𝗮𝘂𝗯𝗮𝗿 𝘂𝗻𝗱 𝗸𝗼𝗺𝗽𝗼𝘀𝘁𝗶𝗲𝗿𝗯𝗮𝗿",
+            "text": "<p>Eukalyptusfasern sind nachhaltig produziert & zu 100% biologisch abbaubar. Die Fasern sind außerdem kompostierbar. Somit können die Bestandteile der Natur zurückgeführt werden.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "text",
+            "show_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        }
+      },
+      "block_order": [
+        "1664261522892f9b82-0",
+        "1664261522892f9b82-1",
+        "1664261522892f9b82-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Die nachhaltigste Bettwäsche, die du je hattest.",
+        "wrapper": "normal",
+        "columns": 3,
+        "videowise": "",
+        "bg_color": "#e8d6ca",
+        "align_text": "text-left",
+        "equalize_height": true,
+        "image_aspect_ratio": 0.8,
+        "show_images": true
+      }
+    },
+    "1664262751556221f0": {
+      "type": "section-image-with-text",
+      "disabled": true,
+      "settings": {
+        "section_height": "six-fifty-height",
+        "text_position": "right",
+        "wrapper": "normal",
+        "image": "shopify://shop_images/custom_resized_6b1a8f91-7599-4b25-b8d5-c557fac53b1e.jpg",
+        "image_background": false,
+        "bg_position": "center-center",
+        "text_alignment": "left",
+        "subheading": "Für mehr Wohlbefinden & besseren Schlaf",
+        "heading": "Wieso eine hochwertige Bettwäsche so wichtig ist.",
+        "heading_size": 100,
+        "text": "<p>Wir verbringen ca. 1/3 unseres Lebens im Bett. Umso wichtiger ist es, dass deine Bettwäsche allen Ansprüchen genügt. Denn erholsamer Schlaf ist essentiell für unser Wohlbefinden. Die einzigartige Geschmeidigkeit unserer Eukalyptus Bettwäsche wird dich jeden Abend aufs Neue begeistern. Hinzu kommen viele Materialeigenschaften, die dich tiefer & besser schlafen lassen. Unsere Bettwäsche wird außerdem mit jedem Waschen noch weicher. Und das alles fair & nachhaltig produziert in Europa, so dass du mit ruhigem Gewissen schlafen kannst. Das alles zeichnet eine hochwertige Bettwäsche aus.</p>",
+        "button_text": "",
+        "button_link": "",
+        "button_style": "primary",
+        "video_url": "",
+        "bg_color": ""
+      }
+    },
+    "9ea7ae4e-7b75-4114-85cd-ad4bf434b98e": {
+      "type": "section-columns",
+      "blocks": {
+        "template--16572707209464__9ea7ae4e-7b75-4114-85cd-ad4bf434b98e-16703274614c72c966-0": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/1_2acbb9c9-ef78-439f-99ee-96fbd196fce8.png",
+            "bg_position": "center-center",
+            "title": "",
+            "text": "<p><strong>Liebevolle Handarbeit statt Massenproduktion</strong></p><p>Wir setzen auf Qualität statt Quantität. In unserer Bettwäsche steckt noch echtes Textilhandwerk. Schneiden, messen, nähen - hinter allen Prozessen steht der liebevolle Einsatz von Menschen, die dafür sorgen, dass du eine hochwertige Bettwäsche hast. Ganz ohne Massenabfertigung am Fließband.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "text",
+            "show_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "template--16572707209464__9ea7ae4e-7b75-4114-85cd-ad4bf434b98e-16703274614c72c966-1": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/7_4ac0b1f5-8838-4fd7-902e-b11b00e28dc9.png",
+            "bg_position": "center-center",
+            "title": "",
+            "text": "<p><strong>Mit Liebe zum Detail in jedem Schritt</strong></p><p>Bei der Produktion unserer Bettwäsche setzen wir auf die Kenntnisse erfahrener Profis. Das spiegelt sich in der Qualität der Bettwäsche wieder. Ob beim Etikett, dem Reißverschluss oder der Konfektionierung - alles wurde per Hand verarbeitet & sorgsam kontrolliert.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "text",
+            "show_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "template--16572707209464__9ea7ae4e-7b75-4114-85cd-ad4bf434b98e-16703274614c72c966-2": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/8.png",
+            "bg_position": "center-center",
+            "title": "",
+            "text": "<p><strong>Portugal statt Asien</strong></p><p>Im Gegensatz zu anderen Herstellern, die fast alle in Asien produzieren lassen, arbeiten wir mit einem kleinen & erfahrenen Betrieb in Portugal zusammen. So können wir in engem Austausch sicherstellen, dass die Produktion unter fairen & sozial gerechten Bedingungen stattfindet.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "text",
+            "show_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        }
+      },
+      "block_order": [
+        "template--16572707209464__9ea7ae4e-7b75-4114-85cd-ad4bf434b98e-16703274614c72c966-0",
+        "template--16572707209464__9ea7ae4e-7b75-4114-85cd-ad4bf434b98e-16703274614c72c966-1",
+        "template--16572707209464__9ea7ae4e-7b75-4114-85cd-ad4bf434b98e-16703274614c72c966-2"
+      ],
+      "settings": {
+        "title": "Made with love.",
+        "wrapper": "normal",
+        "columns": 3,
+        "videowise": "",
+        "bg_color": "#e8d6ca",
+        "align_text": "text-left",
+        "equalize_height": true,
+        "image_aspect_ratio": 0.8,
+        "show_images": true
+      }
+    },
+    "1664260091fd5afba0": {
+      "type": "section-text",
+      "blocks": {
+        "16642600913e4b7c66-1": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>Was unsere Bettwäsche so einzigartig macht.</p>",
+            "size": 135
+          }
+        }
+      },
+      "block_order": [
+        "16642600913e4b7c66-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "text_position": "center",
+        "wrapper": "narrow",
+        "padding": "standard-padding",
+        "bg_color": "#e7eafc",
+        "text_color": "text-dark"
+      }
+    },
+    "166419776811681588": {
+      "type": "section-overlapping-images",
+      "disabled": true,
+      "settings": {
+        "text_position": "right",
+        "text_alignment": "center",
+        "images_width": 750,
+        "images_offset": 60,
+        "image_1": "shopify://shop_images/555.jpg",
+        "image_1_position": "center-center",
+        "image_link_1": "",
+        "image_2_position": "center-center",
+        "image_link_2": "",
+        "hide_image_2": false,
+        "heading": "Was unsere Bettwäsche so einzigartig macht.",
+        "description": "<p></p>",
+        "button_text": "",
+        "button_link": "",
+        "button_style": "text",
+        "video_btn_text": "",
+        "video_btn_url": "",
+        "bg_color": "#e7eafc"
+      }
+    },
+    "tabs": {
+      "type": "section-accordions",
+      "blocks": {
+        "d2e9231d-7fce-41bb-83e7-39f85fd90ffd": {
+          "type": "text",
+          "settings": {
+            "title": "Informationen zum Material",
+            "text": "<p>• 100% TENCEL™ Lyocell (Eukalyptusfaser)</p><p>• Atmungsaktiv - ideal für das ganze Jahr</p><p>• Waschmaschinen geeignet bei 40-60 °C & Trockner geeignet</p><p>• TC 300 (Hohe Fadendichte)</p><p>• Praktischer Reißverschluss</p><p>• Für Allerigiker geeignet, da Lyocellfasern milbenfrei & antibakteriell sind</p><p>• Plastikfreie Lieferung in Recycle Karton</p><p>• Nachhaltig hergestellt in Portugal </p>"
+          }
+        },
+        "acordion-0": {
+          "type": "text",
+          "settings": {
+            "title": "Wie fühlt sich Eukalyptus Bettwäsche an?",
+            "text": "<p>Sie ist sehr weich & kuschelig. Außerdem hat sie einen schönen, seidigen Glanz. Das Material liegt sehr sanft auf der Haut. Du wirst es lieben. <a href=\"/pages/die-story\" title=\"Warum Eukalyptus?\"><strong>Klicke hier um mehr über das Material zu erfahren.</strong></a></p>"
+          }
+        },
+        "acordion-1": {
+          "type": "text",
+          "settings": {
+            "title": "Kann ich eure Bettwäsche erstmal testen?",
+            "text": "<p>Ja, du kannst unsere Bettwäsche 30 Nächte lang testen. Solltest du nicht zufrieden sein, melde dich bei uns und du bekommst dein Geld zurück. So kannst du dich ganz entspannt von unserer Bettwäsche überzeugen und hast kein Risiko.</p>"
+          }
+        },
+        "acordion-2": {
+          "type": "text",
+          "settings": {
+            "title": "Warum ist Eukalyptus Bettwäsche so nachhaltig?",
+            "text": "<p>Zum Einen benötigt Eukalyptus zum Wachsen weder künstliche Bewässerung noch Pestizide. Zum Anderen wird bei der Herstellung der Faser ein ungiftiges Lösungsmittel eingesetzt, das später zu 99,7% wiederverwendet wird. Die EU zeichnete dieses innovative Verfahren mit dem Europäischen Umweltpreis aus. Zudem ist das Material biologisch abbaubar.</p>"
+          }
+        },
+        "e2c74740-123e-4a07-a059-9749019525ba": {
+          "type": "text",
+          "settings": {
+            "title": "Was genau ist in einem Set enthalten?",
+            "text": "<p>Ein Einzelset enthält 1 x Deckenbezug +  1 x Kissenbezug. Beim 200x200 cm Deckenbezug sind 2 x Kissenbezüge enthalten. </p><p>Ein Doppelset enthält 2 x Deckenbezug + 2 x Kissenbezug.</p>"
+          }
+        },
+        "ee106f4a-6e96-46b5-bb30-666664a37773": {
+          "type": "text",
+          "settings": {
+            "title": "Kostenloser Versand & Retoure?",
+            "text": "<p>Ja, wir verschicken deine Bestellung kostenlos innerhalb von 2-3 Werktagen. Im Falle einer Retoure (wovon wir nicht ausgehen) übernehmen wir die Kosten ebenso :)</p>"
+          }
+        }
+      },
+      "block_order": [
+        "d2e9231d-7fce-41bb-83e7-39f85fd90ffd",
+        "acordion-0",
+        "acordion-1",
+        "acordion-2",
+        "e2c74740-123e-4a07-a059-9749019525ba",
+        "ee106f4a-6e96-46b5-bb30-666664a37773"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Häufig gestellte Fragen",
+        "subheading": "",
+        "text": "<p></p>",
+        "tabs_bg_color": "#e8d6ca",
+        "bg_color": "",
+        "text_color": "text-dark"
+      }
+    },
+    "related": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "wrapper": "normal",
+        "limit": 4,
+        "product_recommendations_heading": "You May Also Like",
+        "bg_color": ""
+      }
+    },
+    "1664260433192a560a": {
+      "type": "section-columns",
+      "blocks": {
+        "16642604334264f70e-0": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/PDP_Vorteile.png",
+            "bg_position": "center-center",
+            "title": "",
+            "text": "",
+            "button_text": "",
+            "button_link": "",
+            "button_style": "text",
+            "show_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        }
+      },
+      "block_order": [
+        "16642604334264f70e-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "wrapper": "full",
+        "columns": 2,
+        "videowise": "",
+        "bg_color": "#e8d6ca",
+        "align_text": "text-left",
+        "equalize_height": true,
+        "image_aspect_ratio": 1,
+        "show_images": true
+      }
+    },
+    "16603842842ba20018": {
+      "type": "section-text",
+      "blocks": {
+        "1660384284f046d504-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "<p>Unsere Zertifikate</p>",
+            "size": 125
+          }
+        },
+        "a3089256-7462-4062-ab77-28d981e9cfa2": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>Schlafen mit gutem Gewissen.</p>",
+            "size": 100
+          }
+        },
+        "1660384284f046d504-1": {
+          "type": "heading",
+          "settings": {
+            "text": "<p></p>",
+            "size": 100
+          }
+        },
+        "8a3def3e-b2c6-491a-8098-92e5e2e7bc2d": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Design_ohne_Titel_12.png",
+            "image_width": 500,
+            "image_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "1660384284f046d504-0",
+        "a3089256-7462-4062-ab77-28d981e9cfa2",
+        "1660384284f046d504-1",
+        "8a3def3e-b2c6-491a-8098-92e5e2e7bc2d"
+      ],
+      "disabled": true,
+      "settings": {
+        "text_position": "center",
+        "wrapper": "narrow",
+        "padding": "standard-padding",
+        "bg_color": "#ffffff",
+        "text_color": "text-dark"
+      }
+    },
+    "166127289328269c54": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "c882e340-fb8f-4a62-b1c5-c92c5e2296b8",
+    "16642719111a95bc1b",
+    "icons",
+    "overlapping-images-1",
+    "testimonials",
+    "1664261522240dabb3",
+    "1664262751556221f0",
+    "9ea7ae4e-7b75-4114-85cd-ad4bf434b98e",
+    "1664260091fd5afba0",
+    "166419776811681588",
+    "tabs",
+    "related",
+    "1664260433192a560a",
+    "16603842842ba20018",
+    "166127289328269c54"
+  ]
+}
