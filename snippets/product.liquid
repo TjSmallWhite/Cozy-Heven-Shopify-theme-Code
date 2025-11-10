@@ -159,7 +159,7 @@
         {%- comment -%} Product Thumbnails {%- endcomment -%}
         {%- comment -%} Media Description Text {%- endcomment -%}
         {%- assign has_media_descriptions = false -%}
-        {%- for i in (1..2) -%}
+        {%- for i in (1..20) -%}
           {%- assign text_key = 'media_text_' | append: i -%}
           {%- assign text_value = section.settings[text_key] -%}
           {%- if text_value != blank -%}
@@ -180,32 +180,34 @@
               <div class="product-media-description{% if i == 1 %} is-active{% endif %}"
                    data-media-description
                    data-media-index="{{ forloop.index0 }}">
-                <h3 class="product-media-description__title">{{ media_text }}</h3>
+                <div class="product-media-description__content">
+                  <h3 class="product-media-description__title">{{ media_text }}</h3>
 
-                {%- if media_tooltip != blank -%}
-                  <div class="product-media-description__tooltip-wrapper">
-                    <button type="button"
-                            class="product-media-description__tooltip-trigger"
-                            data-tooltip-trigger
-                            aria-describedby="media-tooltip-{{ i }}">
-                      <span>mehr infos</span>
-                      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                        <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/>
-                        <path d="M8 7V11M8 5V5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                      </svg>
-                    </button>
+                  {%- if media_tooltip != blank -%}
+                    <div class="product-media-description__tooltip-wrapper">
+                      <button type="button"
+                              class="product-media-description__tooltip-trigger"
+                              data-tooltip-trigger
+                              aria-describedby="media-tooltip-{{ i }}">
+                        <span>mehr infos</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/>
+                          <path d="M8 7V11M8 5V5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                      </button>
 
-                    <div class="product-media-description__tooltip"
-                         id="media-tooltip-{{ i }}"
-                         data-tooltip
-                         role="tooltip"
-                         aria-hidden="true">
-                      <div class="product-media-description__tooltip-content rte">
-                        {{ media_tooltip }}
+                      <div class="product-media-description__tooltip"
+                           id="media-tooltip-{{ i }}"
+                           data-tooltip
+                           role="tooltip"
+                           aria-hidden="true">
+                        <div class="product-media-description__tooltip-content rte">
+                          {{ media_tooltip }}
+                        </div>
                       </div>
                     </div>
-                  </div>
-                {%- endif -%}
+                  {%- endif -%}
+                </div>
               </div>
             {%- endif -%}
           {%- endfor -%}
@@ -213,26 +215,41 @@
 
         <style>
           .product-media-descriptions {
-            margin: 1rem 0 1.5rem;
-            min-height: 60px;
+            display: flex;
+            align-items: center;
+
+            min-height: 40px;
+            position: relative;
           }
 
           .product-media-description {
-            display: none;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
             opacity: 0;
-            transition: opacity 0.3s ease;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
           }
 
           .product-media-description.is-active {
-            display: block;
             opacity: 1;
+            visibility: visible;
+            position: relative;
+          }
+
+          /* 左右布局 */
+          .product-media-description__content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            flex-wrap: wrap;
           }
 
           .product-media-description__title {
-            font-size: 1.5rem;
+            font-size: 20px;
             font-weight: 600;
-            margin: 0 0 0.5rem;
-            line-height: 1.3;
           }
 
           .product-media-description__tooltip-wrapper {
@@ -248,7 +265,8 @@
             border: none;
             background: none;
             color: #666;
-            font-size: 0.875rem;
+            font-size: 16px;
+            font-weight: 400;
             text-decoration: underline;
             cursor: pointer;
             transition: color 0.2s ease;
@@ -333,12 +351,39 @@
                 // 初始化tooltip功能
                 this.initTooltips();
 
-                // 监听flickity的change事件
-                const flickityInstance = Flickity.data(this.slider);
-                if (flickityInstance) {
-                  flickityInstance.on('change', (index) => {
-                    this.updateDescription(index);
+                // 监听所有slide的class变化
+                this.observeSlides();
+              }
+
+              observeSlides() {
+                const slides = this.slider.querySelectorAll('.product-single__media-slide');
+
+                // 为每个slide创建observer
+                slides.forEach((slide, index) => {
+                  const observer = new MutationObserver((mutations) => {
+                    mutations.forEach((mutation) => {
+                      if (mutation.type === 'attributes' && mutation.attributeName === 'class') {
+                        // 检查是否有is-selected类
+                        if (slide.classList.contains('is-selected')) {
+                          this.updateDescription(index);
+                        }
+                      }
+                    });
                   });
+
+                  observer.observe(slide, {
+                    attributes: true,
+                    attributeFilter: ['class']
+                  });
+                });
+
+                // 初始化时检查哪个slide是selected
+                const selectedSlide = this.slider.querySelector('.product-single__media-slide.is-selected');
+                if (selectedSlide) {
+                  const index = Array.from(slides).indexOf(selectedSlide);
+                  if (index !== -1) {
+                    this.updateDescription(index);
+                  }
                 }
               }
 
@@ -374,6 +419,8 @@
               updateDescription(index) {
                 if (index === this.currentIndex) return;
 
+                console.log('Switching to slide:', index); // 调试用
+
                 this.currentIndex = index;
 
                 // 隐藏所有描述
@@ -390,17 +437,27 @@
                 const targetDescription = this.container.querySelector(`[data-media-index="${index}"]`);
                 if (targetDescription) {
                   targetDescription.classList.add('is-active');
+                  console.log('Activated description:', index); // 调试用
+                } else {
+                  console.log('No description found for index:', index); // 调试用
                 }
               }
             }
 
             // 初始化
-            document.addEventListener('DOMContentLoaded', () => {
+            function initDescriptions() {
               const container = document.querySelector('[data-product-media-descriptions]');
               if (container) {
                 new ProductMediaDescriptions(container);
               }
-            });
+            }
+
+            // DOM加载完成后初始化
+            if (document.readyState === 'loading') {
+              document.addEventListener('DOMContentLoaded', initDescriptions);
+            } else {
+              initDescriptions();
+            }
           })();
         </script>
       {%- endif -%}
