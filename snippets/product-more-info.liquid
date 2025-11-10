@@ -1,0 +1,145 @@
+{%- liquid
+    assign more_info_text = block.settings.accordion_text_1
+    assign block_id = 'MoreInfo-' | append: block.id
+-%}
+<script>
+    // More Info Toggle
+    class MoreInfoToggle {
+        constructor(container) {
+            this.container = container;
+            this.content = container.querySelector('[data-more-info-content]');
+            this.toggle = container.querySelector('[data-more-info-toggle]');
+
+            if (!this.content || !this.toggle) return;
+
+            this.init();
+        }
+
+        init() {
+            // 检查内容是否超过2行
+            this.checkContentHeight();
+
+            // 绑定点击事件
+            this.toggle.addEventListener('click', () => this.toggleContent());
+
+            // 窗口resize时重新检查
+            window.addEventListener('resize', () => this.checkContentHeight());
+        }
+
+        checkContentHeight() {
+            const lineHeight = parseFloat(getComputedStyle(this.content).lineHeight);
+            const maxHeight = lineHeight * 2; // 2行
+
+            if (this.content.scrollHeight <= maxHeight) {
+                // 内容不超过2行,隐藏toggle按钮
+                this.toggle.classList.add('hidden');
+                this.content.style.maxHeight = 'none';
+            } else {
+                this.toggle.classList.remove('hidden');
+            }
+        }
+
+        toggleContent() {
+            const isExpanded = this.toggle.getAttribute('aria-expanded') === 'true';
+
+            if (isExpanded) {
+                this.content.classList.remove('is-expanded');
+                this.toggle.setAttribute('aria-expanded', 'false');
+                this.toggle.querySelector('[data-toggle-text]').textContent = 'Mehr Infos';
+            } else {
+                this.content.classList.add('is-expanded');
+                this.toggle.setAttribute('aria-expanded', 'true');
+                this.toggle.querySelector('[data-toggle-text]').textContent = 'Weniger anzeigen';
+            }
+        }
+    }
+
+    // 初始化
+    document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('[data-more-info-block]').forEach(block => {
+            new MoreInfoToggle(block);
+        });
+    });
+</script>
+<style>
+    .product-more-info {
+        margin: 1rem 0;
+    }
+
+    .product-more-info__content {
+        position: relative;
+        max-height: 3em; /* 大约2行的高度 */
+        line-height: 1.5;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+    }
+
+    .product-more-info__content::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 1.5em;
+        background: linear-gradient(to bottom, transparent, white);
+        pointer-events: none;
+        opacity: 1;
+        transition: opacity 0.3s ease;
+    }
+
+    .product-more-info__content.is-expanded {
+        max-height: none;
+    }
+
+    .product-more-info__content.is-expanded::after {
+        opacity: 0;
+    }
+
+    .product-more-info__toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-top: 0.5rem;
+        padding: 0;
+        border: none;
+        background: none;
+        color: inherit;
+        font-size: 0.875rem;
+        text-decoration: underline;
+        cursor: pointer;
+    }
+
+    .more-info-toggle__icon {
+        transition: transform 0.3s ease;
+    }
+
+    .product-more-info__toggle[aria-expanded="true"] .more-info-toggle__icon {
+        transform: rotate(180deg);
+    }
+
+    /* 隐藏按钮如果内容不超过2行 */
+    .product-more-info__toggle.hidden {
+        display: none;
+    }
+</style>
+{%- if more_info_text != blank -%}
+    <div class="product-more-info" data-more-info-block>
+        <div class="product-more-info__content rte"
+             id="{{ block_id }}"
+             data-more-info-content>
+            {{ more_info_text }}
+        </div>
+
+        <button class="product-more-info__toggle"
+                aria-controls="{{ block_id }}"
+                aria-expanded="false"
+                data-more-info-toggle>
+      <span class="more-info-toggle__text" data-toggle-text>
+        Mehr Infos
+      </span>
+            <svg class="more-info-toggle__icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+        </button>
+    </div>
+{%- endif -%}

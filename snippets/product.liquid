@@ -1361,7 +1361,8 @@
             <div class="product__block product__accordions" {{ block.shopify_attributes }}>
               {%- render 'product-accordions', block_settings: block.settings -%}
             </div>
-
+              {%- when 'more_info' -%}
+                {%- render 'product-more-info', block: block -%}
           {%- when 'upsell' -%}
             <div class="product__block product__pair" {{ block.shopify_attributes }}>
               {%- render 'upsell-product', upsell_product: block.settings.product, unique: unique -%}
