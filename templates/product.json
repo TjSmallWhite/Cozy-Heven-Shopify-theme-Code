@@ -27,6 +27,15 @@
             "custom_liquid": "<a href=\"#ToWA\" style=\"text-decoration: none;font-size:calc(1rem*var(--adjust-body))\"><strong>💌 ERHALTE 15% RABATT BEI NEWSLETTER ANMELDUNG!</strong></a>"
           }
         },
+        "image_with_text_KNxGXy": {
+          "type": "image_with_text",
+          "settings": {
+            "image": "shopify://shop_images/zufriedene_Kaeufer.webp",
+            "image_width": 100,
+            "text": "<p>Mehr als<strong>53893</strong>Kunden lieben twentythree®</p>",
+            "alignment": "left"
+          }
+        },
         "title": {
           "type": "title",
           "settings": {
@@ -211,6 +220,7 @@
       "block_order": [
         "d1e34020-f9a9-4024-9bf2-853c0a071765",
         "custom_liquid_7KLzwQ",
+        "image_with_text_KNxGXy",
         "title",
         "af92d618-dfd1-402b-92f0-0650e8178f7b",
         "c4a48162-a541-44d6-928e-16ac9da9b772",
