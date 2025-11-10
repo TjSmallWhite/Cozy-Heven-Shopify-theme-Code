@@ -218,16 +218,16 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            height: 50px; /* 固定高度,防止抖动 */
+            height: 50px; /* 增加到50px,留出足够空间 */
             position: relative;
-            overflow: visible; /* 确保tooltip能显示 */
+            overflow: visible;
           }
 
           .product-media-description {
-            position: absolute; /* 全部用绝对定位 */
-            top: 50%; /* 垂直居中 */
+            position: absolute;
+            top: 50%;
             left: 50%;
-            transform: translate(-50%, -50%); /* 居中 */
+            transform: translate(-50%, -50%);
             width: 100%;
             opacity: 0;
             visibility: hidden;
@@ -245,7 +245,7 @@
             align-items: center;
             justify-content: space-between;
             gap: 1rem;
-            flex-wrap: nowrap; /* 改为不换行,防止高度变化 */
+            flex-wrap: nowrap;
             width: 100%;
           }
 
@@ -253,19 +253,19 @@
             font-size: 20px;
             font-weight: 600;
             margin: 0;
-            line-height: 1;
+            line-height: 1.2; /* 稍微增加行高 */
             display: flex;
             align-items: center;
-            white-space: nowrap; /* 标题不换行 */
+            white-space: nowrap;
             overflow: hidden;
-            text-overflow: ellipsis; /* 超长显示省略号 */
+            text-overflow: ellipsis;
           }
 
           .product-media-description__tooltip-wrapper {
             position: relative;
             display: inline-flex;
             align-items: center;
-            flex-shrink: 0; /* 按钮不压缩 */
+            flex-shrink: 0;
           }
 
           .product-media-description__tooltip-trigger {
@@ -278,11 +278,11 @@
             color: #666;
             font-size: 16px;
             font-weight: 400;
-            line-height: 1;
+            line-height: 1.2; /* 稍微增加行高 */
             text-decoration: underline;
             cursor: pointer;
             transition: color 0.2s ease;
-            white-space: nowrap; /* 按钮文字不换行 */
+            white-space: nowrap;
           }
 
           .product-media-description__tooltip-trigger:hover {
@@ -351,7 +351,7 @@
           /* 手机端样式 */
           @media screen and (max-width: 768px) {
             .product-media-descriptions {
-              height: 30px; /* 手机端减小高度 */
+              height: 35px; /* 手机端也适当增加 */
             }
 
             .product-media-description__title {
