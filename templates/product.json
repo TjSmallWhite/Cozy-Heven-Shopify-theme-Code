@@ -121,6 +121,12 @@
             "remove_padding": true
           }
         },
+        "more_info_FQHmep": {
+          "type": "more_info",
+          "settings": {
+            "accordion_text_1": "<p>🌿 Innovativ gewonnen aus kontrolliertem Holzanbau</p><p>☁️ Ultra-Weich-Formel für kuscheliges Schlafgefühl</p><p>🌡️ Thermoregulierung: Nicht zu kalt, nicht zu warm</p><p>🔬 Weniger Nährboden für geruchsbildende Bakterien</p><p>✨ Pflegeleichtes Waschen & hohe Langlebigkeit</p><p>🏆 OEKO-TEX® STANDARD 100 Zertifizierung</p><p>😴 30 Nächte entspannt Probeschlafen</p><p>🎁 Kostenloser, blitzschneller Versand nach DE, AT, CH</p><p>🇵🇹 Faire & hochwertige Handarbeit aus Portugal</p>"
+          }
+        },
         "form": {
           "type": "form",
           "settings": {
@@ -146,12 +152,6 @@
         "description": {
           "type": "description",
           "settings": {}
-        },
-        "more_info_FQHmep": {
-          "type": "more_info",
-          "settings": {
-            "accordion_text_1": "<p>🌿 Innovativ gewonnen aus kontrolliertem Holzanbau</p><p>☁️ Ultra-Weich-Formel für kuscheliges Schlafgefühl</p><p>🌡️ Thermoregulierung: Nicht zu kalt, nicht zu warm</p><p>🔬 Weniger Nährboden für geruchsbildende Bakterien</p><p>✨ Pflegeleichtes Waschen & hohe Langlebigkeit</p><p>🏆 OEKO-TEX® STANDARD 100 Zertifizierung</p><p>😴 30 Nächte entspannt Probeschlafen</p><p>🎁 Kostenloser, blitzschneller Versand nach DE, AT, CH</p><p>🇵🇹 Faire & hochwertige Handarbeit aus Portugal</p>"
-          }
         },
         "product_accordions_7p6qVy": {
           "type": "product_accordions",
@@ -227,11 +227,11 @@
         "85a23b27-3558-4c94-b58d-cf0104e3f5b1",
         "0a77e004-7877-4365-8696-f50c192c60e1",
         "0950ad1c-87bc-4f6e-ab97-723565f7d920",
+        "more_info_FQHmep",
         "form",
         "globo_color_swatch_product_bundles_combo_aFgpNU",
         "73904f7a-c258-4bca-a773-d13647aba347",
         "description",
-        "more_info_FQHmep",
         "product_accordions_7p6qVy",
         "8ea193bd-7235-477b-8f7a-c74b295215ae",
         "2ce2a832-3fa0-4907-b8fb-92905fee8b2e",
