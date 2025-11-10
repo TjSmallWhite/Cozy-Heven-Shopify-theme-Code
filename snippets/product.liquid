@@ -1355,7 +1355,8 @@
                 <p>{{ 'homepage.onboarding.single_product_description' | t }}</p>
               {%- endunless -%}
             </div>
-
+              {%- when 'image_with_text' -%}
+                {%- render 'image-with-text-block', block: block -%}
           {%- when 'product_accordions' -%}
             {%- comment -%} Accordions {%- endcomment -%}
             <div class="product__block product__accordions" {{ block.shopify_attributes }}>
