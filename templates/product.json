@@ -246,7 +246,11 @@
         "image_size": "medium",
         "enable_zoom": true,
         "enable_video_looping": false,
-        "bg_color": "#ffffff"
+        "bg_color": "#ffffff",
+        "media_text_1": "Angenehmes Hautgefühl",
+        "media_tooltip_1": "<p>Detailed information about feature 1</p>",
+        "media_text_2": "Integrierte Eckbändchen",
+        "media_tooltip_2": "<p>Unsere Bettwäsche verfügt an jeder Ecke über praktische Eckbändchen, mit denen du deine Bettdecke im Handumdrehen fixieren kannst. So bleibt sie zuverlässig an ihrem Platz – ganz ohne Verrutschen.</p>"
       }
     },
     "169753505281b147e1": {
