@@ -1,0 +1,75 @@
+{%- liquid
+    assign image = block.settings.image
+    assign text = block.settings.text
+    assign image_width = block.settings.image_width
+    assign alignment = block.settings.alignment
+-%}
+
+<style>
+    .image-with-text-block {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        margin: 1rem 0;
+    }
+
+    .image-with-text-block--center {
+        justify-content: center;
+    }
+
+    .image-with-text-block__images {
+        display: flex;
+        align-items: center;
+        flex-shrink: 0;
+    }
+
+    .image-with-text-block__image {
+        width: {{ image_width }}px;
+        height: {{ image_width }}px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid #fff;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .image-with-text-block__image:not(:first-child) {
+        margin-left: -12px;
+    }
+
+    .image-with-text-block__text {
+        font-size: 1rem;
+        line-height: 1.5;
+        color: inherit;
+    }
+
+    .image-with-text-block__text p {
+        margin: 0;
+    }
+
+    .image-with-text-block__text strong {
+        font-weight: 600;
+    }
+</style>
+
+{%- if image != blank or text != blank -%}
+    <div class="image-with-text-block {% if alignment == 'center' %}image-with-text-block--center{% endif %}">
+        {%- if image != blank -%}
+            <div class="image-with-text-block__images">
+                <img
+                        src="{{ image | image_url: width: image_width }}"
+                        alt="{{ image.alt | escape }}"
+                        class="image-with-text-block__image"
+                        width="{{ image_width }}"
+                        height="{{ image_width }}"
+                        loading="lazy"
+                >
+            </div>
+        {%- endif -%}
+
+        {%- if text != blank -%}
+            <div class="image-with-text-block__text rte">
+                {{ text }}
+            </div>
+        {%- endif -%}
+    </div>
+{%- endif -%}
