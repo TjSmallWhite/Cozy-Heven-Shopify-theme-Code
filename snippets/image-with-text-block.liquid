@@ -1,7 +1,7 @@
 {%- liquid
     assign image = block.settings.image
     assign text = block.settings.text
-    assign image_width = block.settings.image_width
+    assign image_height = block.settings.image_height
     assign alignment = block.settings.alignment
 -%}
 
@@ -9,7 +9,7 @@
     .image-with-text-block {
         display: flex;
         align-items: center;
-        gap: 0.75rem;
+        gap: 0.5rem;
         margin: 1rem 0;
     }
 
@@ -21,24 +21,18 @@
         display: flex;
         align-items: center;
         flex-shrink: 0;
+        line-height: 0;
     }
 
     .image-with-text-block__image {
-        width: {{ image_width }}px;
-        height: {{ image_width }}px;
-        border-radius: 50%;
+        height: {{ image_height }}px;
+        width: auto;
         object-fit: cover;
-        border: 2px solid #fff;
-        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-    }
-
-    .image-with-text-block__image:not(:first-child) {
-        margin-left: -12px;
     }
 
     .image-with-text-block__text {
-        font-size: 1rem;
-        line-height: 1.5;
+        font-size: 11px;
+        line-height: 1.4;
         color: inherit;
     }
 
@@ -56,11 +50,10 @@
         {%- if image != blank -%}
             <div class="image-with-text-block__images">
                 <img
-                        src="{{ image | image_url: width: image_width }}"
+                        src="{{ image | image_url: height: image_height }}"
                         alt="{{ image.alt | escape }}"
                         class="image-with-text-block__image"
-                        width="{{ image_width }}"
-                        height="{{ image_width }}"
+                        height="{{ image_height }}"
                         loading="lazy"
                 >
             </div>
