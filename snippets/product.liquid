@@ -217,7 +217,7 @@
           .product-media-descriptions {
             display: flex;
             align-items: center;
-            justify-content: center; /* 容器居中 */
+            justify-content: center;
             min-height: 40px;
             position: relative;
           }
@@ -241,23 +241,26 @@
           /* 左右布局 */
           .product-media-description__content {
             display: flex;
-            align-items: center;
-            justify-content: space-between; /* 两端对齐 */
+            align-items: center; /* 垂直居中对齐 */
+            justify-content: space-between;
             gap: 1rem;
             flex-wrap: wrap;
-            width: 100%; /* 确保占满宽度 */
+            width: 100%;
           }
 
           .product-media-description__title {
             font-size: 20px;
             font-weight: 600;
             margin: 0;
-            line-height: 1.3;
+            line-height: 1; /* 改为1,更紧凑 */
+            display: flex;
+            align-items: center; /* 确保文字垂直居中 */
           }
 
           .product-media-description__tooltip-wrapper {
             position: relative;
-            display: inline-block;
+            display: inline-flex; /* 改为inline-flex */
+            align-items: center; /* 垂直居中 */
           }
 
           .product-media-description__tooltip-trigger {
@@ -270,6 +273,7 @@
             color: #666;
             font-size: 16px;
             font-weight: 400;
+            line-height: 1; /* 统一行高为1 */
             text-decoration: underline;
             cursor: pointer;
             transition: color 0.2s ease;
@@ -282,13 +286,14 @@
           .product-media-description__tooltip-trigger svg {
             width: 16px;
             height: 16px;
+            flex-shrink: 0; /* 防止svg被压缩 */
           }
 
           .product-media-description__tooltip {
             position: absolute;
             bottom: calc(100% + 0.5rem);
-            right: 0; /* 改为右对齐 */
-            left: auto; /* 移除左对齐 */
+            right: 0;
+            left: auto;
             min-width: 250px;
             max-width: 350px;
             padding: 1rem;
@@ -323,12 +328,12 @@
             margin-bottom: 0;
           }
 
-          /* 箭头 - 移到右边 */
+          /* 箭头 */
           .product-media-description__tooltip::after {
             content: '';
             position: absolute;
             top: 100%;
-            right: 1rem; /* 改为右边对齐 */
+            right: 1rem;
             left: auto;
             width: 0;
             height: 0;
@@ -354,7 +359,7 @@
 
             .product-media-description__tooltip {
               min-width: 200px;
-              max-width: calc(100vw - 2rem); /* 确保不超出屏幕 */
+              max-width: calc(100vw - 2rem);
               font-size: 12px;
             }
 
