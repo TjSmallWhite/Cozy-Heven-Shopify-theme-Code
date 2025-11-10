@@ -157,6 +157,253 @@
 
       {%- unless section_type == 'quickview' -%}
         {%- comment -%} Product Thumbnails {%- endcomment -%}
+        {%- comment -%} Media Description Text {%- endcomment -%}
+        {%- assign has_media_descriptions = false -%}
+        {%- for i in (1..2) -%}
+          {%- assign text_key = 'media_text_' | append: i -%}
+          {%- assign text_value = section.settings[text_key] -%}
+          {%- if text_value != blank -%}
+            {%- assign has_media_descriptions = true -%}
+            {%- break -%}
+          {%- endif -%}
+        {%- endfor -%}
+
+      {%- if has_media_descriptions and product.media.size > 0 -%}
+        <div class="product-media-descriptions" data-product-media-descriptions>
+          {%- for i in (1..product.media.size) -%}
+            {%- assign text_key = 'media_text_' | append: i -%}
+            {%- assign tooltip_key = 'media_tooltip_' | append: i -%}
+            {%- assign media_text = section.settings[text_key] -%}
+            {%- assign media_tooltip = section.settings[tooltip_key] -%}
+
+            {%- if media_text != blank or media_tooltip != blank -%}
+              <div class="product-media-description{% if i == 1 %} is-active{% endif %}"
+                   data-media-description
+                   data-media-index="{{ forloop.index0 }}">
+                <h3 class="product-media-description__title">{{ media_text }}</h3>
+
+                {%- if media_tooltip != blank -%}
+                  <div class="product-media-description__tooltip-wrapper">
+                    <button type="button"
+                            class="product-media-description__tooltip-trigger"
+                            data-tooltip-trigger
+                            aria-describedby="media-tooltip-{{ i }}">
+                      <span>mehr infos</span>
+                      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M8 7V11M8 5V5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                      </svg>
+                    </button>
+
+                    <div class="product-media-description__tooltip"
+                         id="media-tooltip-{{ i }}"
+                         data-tooltip
+                         role="tooltip"
+                         aria-hidden="true">
+                      <div class="product-media-description__tooltip-content rte">
+                        {{ media_tooltip }}
+                      </div>
+                    </div>
+                  </div>
+                {%- endif -%}
+              </div>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+
+        <style>
+          .product-media-descriptions {
+            margin: 1rem 0 1.5rem;
+            min-height: 60px;
+          }
+
+          .product-media-description {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+          }
+
+          .product-media-description.is-active {
+            display: block;
+            opacity: 1;
+          }
+
+          .product-media-description__title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin: 0 0 0.5rem;
+            line-height: 1.3;
+          }
+
+          .product-media-description__tooltip-wrapper {
+            position: relative;
+            display: inline-block;
+          }
+
+          .product-media-description__tooltip-trigger {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.25rem;
+            padding: 0;
+            border: none;
+            background: none;
+            color: #666;
+            font-size: 0.875rem;
+            text-decoration: underline;
+            cursor: pointer;
+            transition: color 0.2s ease;
+          }
+
+          .product-media-description__tooltip-trigger:hover {
+            color: #000;
+          }
+
+          .product-media-description__tooltip-trigger svg {
+            width: 16px;
+            height: 16px;
+          }
+
+          .product-media-description__tooltip {
+            position: absolute;
+            bottom: calc(100% + 0.5rem);
+            left: 0;
+            min-width: 250px;
+            max-width: 350px;
+            padding: 1rem;
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            z-index: 100;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(5px);
+            transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+          }
+
+          .product-media-description__tooltip[aria-hidden="false"] {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+          }
+
+          .product-media-description__tooltip-content {
+            font-size: 0.875rem;
+            line-height: 1.5;
+            color: #333;
+          }
+
+          .product-media-description__tooltip-content p {
+            margin: 0 0 0.5rem;
+          }
+
+          .product-media-description__tooltip-content p:last-child {
+            margin-bottom: 0;
+          }
+
+          /* 箭头 */
+          .product-media-description__tooltip::after {
+            content: '';
+            position: absolute;
+            top: 100%;
+            left: 1rem;
+            width: 0;
+            height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-top: 6px solid #fff;
+          }
+        </style>
+
+        <script>
+          (function() {
+            class ProductMediaDescriptions {
+              constructor(container) {
+                this.container = container;
+                this.descriptions = container.querySelectorAll('[data-media-description]');
+                this.slider = document.querySelector('[data-product-single-media-slider]');
+                this.currentIndex = 0;
+
+                if (!this.slider || this.descriptions.length === 0) return;
+
+                this.init();
+              }
+
+              init() {
+                // 初始化tooltip功能
+                this.initTooltips();
+
+                // 监听flickity的change事件
+                const flickityInstance = Flickity.data(this.slider);
+                if (flickityInstance) {
+                  flickityInstance.on('change', (index) => {
+                    this.updateDescription(index);
+                  });
+                }
+              }
+
+              initTooltips() {
+                this.descriptions.forEach(description => {
+                  const trigger = description.querySelector('[data-tooltip-trigger]');
+                  const tooltip = description.querySelector('[data-tooltip]');
+
+                  if (!trigger || !tooltip) return;
+
+                  trigger.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const isOpen = tooltip.getAttribute('aria-hidden') === 'false';
+
+                    // 关闭所有其他tooltip
+                    document.querySelectorAll('[data-tooltip]').forEach(t => {
+                      t.setAttribute('aria-hidden', 'true');
+                    });
+
+                    // 切换当前tooltip
+                    tooltip.setAttribute('aria-hidden', isOpen ? 'true' : 'false');
+                  });
+
+                  // 点击外部关闭tooltip
+                  document.addEventListener('click', (e) => {
+                    if (!description.contains(e.target)) {
+                      tooltip.setAttribute('aria-hidden', 'true');
+                    }
+                  });
+                });
+              }
+
+              updateDescription(index) {
+                if (index === this.currentIndex) return;
+
+                this.currentIndex = index;
+
+                // 隐藏所有描述
+                this.descriptions.forEach(desc => {
+                  desc.classList.remove('is-active');
+                  // 同时关闭tooltip
+                  const tooltip = desc.querySelector('[data-tooltip]');
+                  if (tooltip) {
+                    tooltip.setAttribute('aria-hidden', 'true');
+                  }
+                });
+
+                // 显示对应的描述
+                const targetDescription = this.container.querySelector(`[data-media-index="${index}"]`);
+                if (targetDescription) {
+                  targetDescription.classList.add('is-active');
+                }
+              }
+            }
+
+            // 初始化
+            document.addEventListener('DOMContentLoaded', () => {
+              const container = document.querySelector('[data-product-media-descriptions]');
+              if (container) {
+                new ProductMediaDescriptions(container);
+              }
+            });
+          })();
+        </script>
+      {%- endif -%}
         {%- if product.media.size > 1 and hide_product_thumbnails == false -%}
           <div class="product-single__thumbnails" id="ProductThumbs" data-product-single-media-thumbs>
             {%- comment -%} Show Featured media thumbnail first {%- endcomment -%}
