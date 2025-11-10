@@ -31,7 +31,7 @@
           "type": "image_with_text",
           "settings": {
             "image": "shopify://shop_images/zufriedene_Kaeufer.webp",
-            "image_width": 100,
+            "image_height": 20,
             "text": "<p>Mehr als<strong>53893</strong>Kunden lieben twentythree®</p>",
             "alignment": "left"
           }
